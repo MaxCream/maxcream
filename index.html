@@ -3,121 +3,127 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Max Cream — бронь стола</title>
+<title>Katana · Rucola · Max Cream — бронь стола</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Manrope:wght@400;600;700&display=swap">
 <style>
 /*
-VOICE: тёплый вечер в ресторане, уверенно и коротко, как хороший администратор
-IDEA: бронь-карточка на столе у горящей помпейской печи
-PICTURE: вертикальное видео ресторана в рамке
-COLOUR and TYPE: глубокий зелёный зал, камень, томатный акцент; Playfair Display + Manrope
-LAYOUT: герой-полоса, поводы, кухни, акции, шефы, как проходит бронь, форма, футер
+VOICE: светло, по-итальянски празднично, чётко; как фирменная вывеска
+IDEA: трёхцветная полоса и тройной логотип Katana / Rucola / Max Cream
+PICTURE: вертикальное видео ресторана в рамке и логотип над заголовком
+COLOUR and TYPE: белый фон, чёрный текст, красный #e8232a, зелёный #2f9e44; Oswald + Manrope
+LAYOUT: полоса-триколор, шапка, герой, поводы, три бренда, акции, бронь, футер
 */
-:root{color-scheme:light dark;
---bg:light-dark(#f4f1ea,#0f1a16);--ink:light-dark(#14231d,#efe9dd);--soft:light-dark(#4c5a53,#b5bdb5);
---deep:#1d3a2f;--deep2:#17302a;--stone:#f4f1ea;--tom:#e2492f;--tom2:#c63a22;
---card:light-dark(#fffdf8,#16251f);--line:light-dark(#ddd6c8,#2a3d35)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff;--ink:#141414;--soft:#555;--red:#e8232a;--red2:#c81a20;--green:#2f9e44;--green2:#25803a;--gray:#f5f5f3;--line:#e6e6e2;--card:#fff}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .band{padding:clamp(36px,5vw,80px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;margin:0;text-wrap:balance;line-height:1.08}
-h1{font-size:clamp(36px,5.4vw,58px)}h2{font-size:clamp(28px,3.6vw,44px);margin-bottom:14px}h3{font-size:22px}
+.tri{height:6px;background:linear-gradient(90deg,var(--green) 0 33.33%,#fff 33.33% 66.66%,var(--red) 66.66%)}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:600;margin:0;text-wrap:balance;line-height:1.08;text-transform:none}
+h1{font-size:clamp(36px,5vw,56px)}h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:14px}h3{font-size:22px}
 p{margin:0 0 10px}.lead{font-size:17px;max-width:62ch;color:var(--soft)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--tom);color:#fff;font:700 16px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer}
-.btn:hover{background:var(--tom2)}.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #f6b23c;outline-offset:2px}
-.btn.ghost{background:transparent;border:2px solid currentColor;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--red);color:#fff;font:700 16px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--red2)}
+.btn.menu{background:var(--green);color:#fff}.btn.menu:hover{background:var(--green2)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--green);outline-offset:2px}
 /* nav */
-nav{position:sticky;top:0;z-index:5;background:var(--deep);color:var(--stone)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px max(5vw,16px);flex-wrap:wrap}
-.logo{font:700 22px "Playfair Display",serif;color:var(--stone);text-decoration:none}
-.links{display:flex;gap:18px;flex-wrap:wrap}.links a{color:#cfd9d2;text-decoration:none;font-size:15px}.links a:hover{color:#fff}
-nav .btn{min-height:42px;padding:0 18px;font-size:15px}
-@media(max-width:760px){.links{display:none}}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px max(5vw,16px);flex-wrap:wrap}
+.logo img{height:44px;width:auto;display:block}
+.links{display:flex;gap:18px;flex-wrap:wrap}.links a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:600}.links a:hover{color:var(--red)}
+.navbtns{display:flex;gap:8px}nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:900px){.links{display:none}}
 /* hero */
-.hero{background:var(--deep);color:var(--stone)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
-.tag{display:inline-block;background:rgba(255,255,255,.1);border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:18px}
-.hero p.lead{color:#cbd6cf;margin:18px 0 26px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,4vw,56px);align-items:center}
+.herologo{width:min(100%,520px);height:auto;display:block;margin:0 0 22px -6px}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--gray);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;margin-bottom:16px}
+.tag::before{content:"";width:22px;height:8px;border-radius:2px;background:linear-gradient(90deg,var(--green) 0 33%,#ddd 33% 66%,var(--red) 66%)}
+.hero p.lead{margin:16px 0 24px}
 .hero .row{display:flex;gap:12px;flex-wrap:wrap}
-.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px;font-size:14px;color:#cbd6cf}.facts b{display:block;font:700 22px "Playfair Display",serif;color:#fff}
-.scene{aspect-ratio:9/16;height:min(78vh,680px);max-width:100%;justify-self:center;border-radius:24px;overflow:hidden;background:#0c1612;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:var(--soft)}.facts b{display:block;font:600 24px Oswald,sans-serif;color:var(--ink)}
+.facts span:nth-child(1) b{color:var(--green)}.facts span:nth-child(3) b{color:var(--red)}
+.scene{aspect-ratio:9/16;height:min(78vh,660px);max-width:100%;justify-self:center;border-radius:24px;overflow:hidden;background:#111;border:6px solid #fff;box-shadow:0 0 0 3px var(--green),0 0 0 6px #fff,0 0 0 9px var(--red),0 24px 60px rgba(0,0,0,.2)}
 .scene video{width:100%;height:100%;object-fit:cover;display:block}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.scene{height:auto;width:min(100%,380px)}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.scene{height:auto;width:min(100%,360px)}}
 /* cards */
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));margin-top:26px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
 .card h3{margin-bottom:8px}.card p{color:var(--soft);margin:0}
-.ico{width:44px;height:44px;border-radius:12px;background:var(--deep);display:grid;place-items:center;margin-bottom:14px}
-.ico svg{width:24px;height:24px;stroke:var(--stone);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-/* concepts */
-.alt{background:var(--deep2);color:var(--stone)}
-.alt .lead{color:#c3cfc8}
-.alt .card{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12)}.alt .card p{color:#c3cfc8}
-.chef{font-size:14px;color:#f6b23c;margin-top:12px;font-weight:600}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--red);display:grid;place-items:center;margin-bottom:14px}
+.card:nth-child(even) .ico{background:var(--green)}
+.ico svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* brands */
+.alt{background:var(--gray)}
+.brands{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin-top:26px}
+.brand{background:#fff;border-radius:20px;padding:20px 22px 24px;border:1px solid var(--line);display:flex;flex-direction:column}
+.brand img{width:100%;height:150px;object-fit:contain;display:block;margin-bottom:12px}
+.brand p{color:var(--soft);margin:0}
+.chef{font-size:14px;color:var(--green);margin-top:12px;font-weight:700}
+.bar{margin-top:16px;display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px}
+.bar p{margin:0;color:var(--soft)}
+.menucta{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 26px;border-radius:20px;background:var(--green);color:#fff;text-decoration:none}
+.menucta b{display:block;font:600 clamp(22px,2.6vw,30px) Oswald,sans-serif;margin-bottom:4px}
+.menucta .btn.menu{background:#fff;color:var(--green2)}
 /* promo */
 .promo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:26px}
-.pc{border-radius:20px;padding:26px;background:var(--tom);color:#fff;display:flex;flex-direction:column;gap:6px}
-.pc:nth-child(2){background:var(--deep)}
-.pc .day{font-size:14px;opacity:.85}.pc .big{font:700 clamp(34px,4vw,44px) "Playfair Display",serif;line-height:1}
-.pc .btn{background:#fff;color:#14231d;align-self:flex-start;margin-top:12px}
+.pc{border-radius:20px;padding:26px;background:var(--red);color:#fff;display:flex;flex-direction:column;gap:6px}
+.pc:nth-child(2){background:var(--green)}
+.pc .day{font-size:14px;opacity:.9}.pc .big{font:600 clamp(36px,4vw,48px) Oswald,sans-serif;line-height:1}
+.pc .btn{background:#fff;color:var(--ink);align-self:flex-start;margin-top:12px}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:26px;counter-reset:s;list-style:none;padding:0}
-.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--tom);color:#fff;font-weight:700;margin-bottom:12px}
+.steps li{counter-increment:s;background:var(--gray);border-radius:18px;padding:22px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;margin-bottom:12px}
+.steps li:nth-child(even)::before{background:var(--green)}
 .steps b{display:block;margin-bottom:4px}.steps span{color:var(--soft)}
 /* form */
-#book{background:var(--deep);color:var(--stone)}
+#book{background:#141414;color:#fff}
 #book .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:start}
 @media(max-width:860px){#book .wrap{grid-template-columns:1fr}}
-#book .lead{color:#c3cfc8}
-form{background:var(--card);color:var(--ink);border-radius:22px;padding:clamp(18px,3vw,30px);display:grid;gap:14px;grid-template-columns:1fr 1fr}
+#book .lead{color:#c9c9c9}
+form{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(18px,3vw,30px);display:grid;gap:14px;grid-template-columns:1fr 1fr;border-top:6px solid var(--red)}
 .f{display:grid;gap:6px}.f.full{grid-column:1/-1}
 @media(max-width:520px){form{grid-template-columns:1fr}}
 label{font-size:14px;font-weight:600}
-input,select,textarea{font:16px Manrope,sans-serif;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+input,select,textarea{font:16px Manrope,sans-serif;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--gray);color:var(--ink);width:100%}
 textarea{min-height:88px;resize:vertical}
-.err{color:var(--tom);font-size:13px;min-height:0}
+.err{color:var(--red);font-size:13px}
 .guests{display:flex;gap:8px;flex-wrap:wrap}
-.guests button{min-width:48px;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 16px Manrope,sans-serif;cursor:pointer}
-.guests button[aria-pressed=true]{background:var(--tom);border-color:var(--tom);color:#fff}
+.guests button{min-width:48px;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--gray);color:var(--ink);font:600 16px Manrope,sans-serif;cursor:pointer}
+.guests button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
 .note{font-size:13px;color:var(--soft);grid-column:1/-1;margin:0}
-.done{grid-column:1/-1;background:var(--bg);border-radius:16px;padding:18px;display:none}
+.done{grid-column:1/-1;background:var(--gray);border-radius:16px;padding:18px;display:none}
 .done.on{display:block}.done pre{white-space:pre-wrap;font:15px/1.5 Manrope,sans-serif;margin:8px 0 14px}
 .done .row{display:flex;gap:10px;flex-wrap:wrap}
+.btn.ghost{background:transparent;border:2px solid currentColor;color:inherit}
 .contacts{margin-top:26px;display:grid;gap:10px;font-size:15px}.contacts a{color:#fff}
-footer{background:#0c1612;color:#9fb0a7;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-footer a{color:#dfe7e2}
-.demo{font-size:13px;color:#f6b23c}
-.btn.menu{background:#f6b23c;color:#14231d}.btn.menu:hover{background:#ffc75a}
-.navbtns{display:flex;gap:8px}
-.menucta{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 26px;border-radius:20px;background:#f6b23c;color:#14231d;text-decoration:none}
-.menucta b{display:block;font:700 clamp(22px,2.6vw,30px) "Playfair Display",serif;margin-bottom:4px}
-.menucta .btn.menu{background:#14231d;color:#fff}
-.menucta:hover .btn.menu{background:#000}
+footer{background:#fff;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+footer img{height:40px;width:auto;display:block}
+footer a{color:var(--ink);font-weight:600}
 .mbar{display:none}
-@media(max-width:600px){.mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:9;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(15,26,22,.94);backdrop-filter:blur(6px)}body{padding-bottom:72px}nav .navbtns{display:none}}
+@media(max-width:600px){.mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:9;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(6px)}body{padding-bottom:72px}nav .navbtns{display:none}.logo img{height:36px}}
 </style>
 </head>
 <body>
+<div class="tri"></div>
 <nav><div class="wrap">
-  <a class="logo" href="#top">Max Cream</a>
-  <div class="links"><a href="#when">Поводы</a><a href="#menu">Кухни</a><a href="#promo">Акции</a><a href="#how">Как забронировать</a></div>
+  <a class="logo" href="#top"><img src="logo.jpg" alt="Katana / Rucola / Max Cream" width="1280" height="392"></a>
+  <div class="links"><a href="#when">Поводы</a><a href="#menu">Наши кухни</a><a href="#promo">Акции</a><a href="#how">Как забронировать</a></div>
   <div class="navbtns"><a class="btn menu" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a class="btn" href="#book">Забронировать</a></div>
 </div></nav>
 
 <header class="hero band" id="top"><div class="wrap">
   <div>
+    <img class="herologo" src="logo.jpg" alt="Katana sushi, Rucola — пицца, паста, гриль, Max Cream" width="1280" height="392">
     <span class="tag">Талдыкорган, Назарбаева, 88</span>
     <h1>Забронируйте стол — мы подготовим вечер к вашему приходу</h1>
-    <p class="lead">Пицца из помпейской печи, европейская и японская кухня, авторский бар — в одном зале. Оставьте заявку за минуту, администратор подтвердит бронь в WhatsApp.</p>
+    <p class="lead">Три кухни под одной крышей: суши Katana, пицца, паста и гриль Rucola, десерты Max Cream и бар. Оставьте заявку за минуту, администратор подтвердит бронь в WhatsApp.</p>
     <div class="row"><a class="btn" href="#book">Забронировать стол</a><a class="btn menu" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Смотреть меню</a></div>
-    <div class="facts"><span><b>4 кухни</b>пицца, Европа, Япония, бар</span><span><b>1 минута</b>на заявку</span><span><b>1+1</b>по вторникам и четвергам</span></div>
+    <div class="facts"><span><b>3 бренда</b>Katana, Rucola, Max Cream</span><span><b>1 минута</b>на заявку</span><span><b>1+1</b>по вторникам и четвергам</span></div>
   </div>
   <div class="scene">
     <video src="oven.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Видео из ресторана Max Cream"></video>
@@ -136,16 +142,16 @@ footer a{color:#dfe7e2}
 </div></section>
 
 <section class="band alt" id="menu"><div class="wrap">
-  <h2>Четыре кухни в одном зале</h2>
-  <p class="lead">Каждый в компании найдёт своё: кто-то закажет роллы, кто-то стейк, а пиццу возьмут на всех.</p>
-  <div class="grid">
-    <div class="card"><h3>Пицца</h3><p>Новая пицца из печи помпейского типа Morello Forni — тонкое тесто и живой огонь.</p></div>
-    <div class="card"><h3>Европейская кухня</h3><p>Стейки, рыба, горячие блюда и салаты.</p><div class="chef">Шеф Максим</div></div>
-    <div class="card"><h3>Японская кухня</h3><p>Роллы, суши и горячие блюда японской кухни.</p><div class="chef">Шеф Олег</div></div>
-    <div class="card"><h3>Бар</h3><p>Коктейли и напитки к любому блюду.</p><div class="chef">Шеф бара Антон</div></div>
+  <h2>Три кухни в одном зале</h2>
+  <p class="lead">Каждый в компании найдёт своё: кто-то закажет роллы, кто-то пиццу или стейк, а на десерт — мороженое.</p>
+  <div class="brands">
+    <div class="brand"><img src="logo-katana.jpg" alt="Katana sushi" loading="lazy"><h3>Японская кухня</h3><p>Суши, роллы и горячие блюда японской кухни.</p><div class="chef">Шеф Олег</div></div>
+    <div class="brand"><img src="logo-rucola.jpg" alt="Rucola — пицца, паста, гриль" loading="lazy"><h3>Пицца, паста, гриль</h3><p>Пицца из печи помпейского типа Morello Forni, паста, стейки и рыба на гриле.</p><div class="chef">Шеф Максим</div></div>
+    <div class="brand"><img src="logo-maxcream.jpg" alt="Max Cream" loading="lazy"><h3>Десерты</h3><p>Мороженое и десерты Max Cream — сладкое завершение вечера.</p></div>
   </div>
+  <div class="bar"><div class="ico" style="margin:0;flex:none"><svg viewBox="0 0 24 24"><path d="M5 4h14l-7 8zM12 12v7M8 20h8"/></svg></div><p><b style="color:var(--ink)">Бар</b> — коктейли и напитки к любому блюду. Шеф бара Антон.</p></div>
   <a class="menucta" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">
-    <span><b>Полное меню Max Cream</b>Все блюда, цены и фото — пицца, Европа, Япония и бар</span>
+    <span><b>Полное меню</b>Все блюда, цены и фото — Katana, Rucola, Max Cream и бар</span>
     <span class="btn menu">Открыть меню →</span>
   </a>
 </div></section>
@@ -199,9 +205,10 @@ footer a{color:#dfe7e2}
 </div></section>
 
 <footer class="band" style="padding-block:28px"><div class="wrap">
-  <span><b style="color:#fff;font-family:'Playfair Display',serif">Max Cream</b> · Талдыкорган, ул. Назарбаева, 88</span>
+  <span style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><img src="logo.jpg" alt="Katana / Rucola / Max Cream" width="1280" height="392" loading="lazy">Талдыкорган, ул. Назарбаева, 88</span>
   <span style="display:flex;gap:18px"><a href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a href="https://instagram.com/maxcream__restaurant">Instagram</a></span>
 </div></footer>
+<div class="tri"></div>
 <div class="mbar"><a class="btn menu" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a class="btn" href="#book">Забронировать</a></div>
 
 <script>
