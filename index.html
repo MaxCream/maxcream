@@ -108,6 +108,14 @@ footer{background:#fff;color:var(--soft);font-size:14px;border-top:1px solid var
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
 footer img{height:40px;width:auto;display:block}
 footer a{color:var(--ink);font-weight:600}
+.soc{display:flex;gap:8px;flex-wrap:wrap}
+.soc a{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;transition:transform .15s}
+.soc a:hover{transform:translateY(-2px)}
+.soc svg{width:22px;height:22px}
+.soc .ig{background:linear-gradient(45deg,#f9a825,#e8232a 45%,#a020c8)}
+.soc .tt{background:#141414;box-shadow:inset 0 0 0 1px #444}
+.soc .gis{background:#19aa1e}
+.soc .ya{background:#fc3f1d}
 .mbar{display:none}
 @media(max-width:600px){.mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:9;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(6px)}body{padding-bottom:72px}nav .navbtns{display:none}.logo img{height:36px}}
 </style>
@@ -192,8 +200,8 @@ footer a{color:var(--ink);font-weight:600}
       <span>WhatsApp: <a id="waText" href="#">—</a></span>
       <span>Меню: <a href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">открыть меню ресторана</a></span>
       <span>Доставка: <a href="https://maxcream.kamiqr.com/menu/delivery" target="_blank" rel="noopener">заказать доставку</a></span>
-      <span>Instagram: <a href="https://instagram.com/maxcream__restaurant">@maxcream__restaurant</a></span>
       <span>Адрес: Талдыкорган, ул. Назарбаева, 88</span>
+      <div class="soc"><a class="ig" href="https://www.instagram.com/maxcream__restaurant" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16.8" cy="7.2" r="1.2" fill="#fff"/></svg></a><a class="tt" href="https://www.tiktok.com/@maxcream_restaura" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 4v10.2a2.8 2.8 0 1 1-2.8-2.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5 4c.4 2.4 2 4 4.5 4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></a><a class="gis" href="https://2gis.kz/almaty/geo/70000001071534729" target="_blank" rel="noopener" aria-label="2ГИС" title="2ГИС"><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="15.5" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="9" fill="#fff">2GIS</text></svg></a><a class="ya" href="https://yandex.ru/maps/org/makskrim_rukola_katana/84374439691" target="_blank" rel="noopener" aria-label="Яндекс Карты" title="Яндекс Карты"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a5.5 5.5 0 0 0-5.5 5.5c0 4 5.5 11.5 5.5 11.5s5.5-7.5 5.5-11.5A5.5 5.5 0 0 0 12 3.5Z" fill="#fff"/><circle cx="12" cy="9" r="2.2" fill="#fc3f1d"/></svg></a></div>
     </div>
   </div>
   <form id="f" novalidate>
@@ -216,7 +224,7 @@ footer a{color:var(--ink);font-weight:600}
 
 <footer class="band" style="padding-block:28px"><div class="wrap">
   <span style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><img src="logo.jpg" alt="Katana / Rucola / Max Cream" width="1280" height="392" loading="lazy">Талдыкорган, ул. Назарбаева, 88</span>
-  <span style="display:flex;gap:18px"><a href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a href="https://maxcream.kamiqr.com/menu/delivery" target="_blank" rel="noopener">Доставка</a><a href="https://instagram.com/maxcream__restaurant">Instagram</a></span>
+  <span style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"><a href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a href="https://maxcream.kamiqr.com/menu/delivery" target="_blank" rel="noopener">Доставка</a><div class="soc"><a class="ig" href="https://www.instagram.com/maxcream__restaurant" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16.8" cy="7.2" r="1.2" fill="#fff"/></svg></a><a class="tt" href="https://www.tiktok.com/@maxcream_restaura" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 4v10.2a2.8 2.8 0 1 1-2.8-2.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5 4c.4 2.4 2 4 4.5 4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></a><a class="gis" href="https://2gis.kz/almaty/geo/70000001071534729" target="_blank" rel="noopener" aria-label="2ГИС" title="2ГИС"><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="15.5" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="9" fill="#fff">2GIS</text></svg></a><a class="ya" href="https://yandex.ru/maps/org/makskrim_rukola_katana/84374439691" target="_blank" rel="noopener" aria-label="Яндекс Карты" title="Яндекс Карты"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a5.5 5.5 0 0 0-5.5 5.5c0 4 5.5 11.5 5.5 11.5s5.5-7.5 5.5-11.5A5.5 5.5 0 0 0 12 3.5Z" fill="#fff"/><circle cx="12" cy="9" r="2.2" fill="#fc3f1d"/></svg></a></div></span>
 </div></footer>
 <div class="tri"></div>
 <div class="mbar"><a class="btn menu" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a class="btn" href="#book">Забронировать</a></div>
