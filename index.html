@@ -219,7 +219,7 @@ footer a{color:var(--ink);font-weight:600}
   </div>
   <form id="f" novalidate>
     <div class="f"><label for="name">Имя</label><input id="name" autocomplete="name" placeholder="Как к вам обращаться"><span class="err" id="e-name"></span></div>
-    <div class="f"><label for="phone">Телефон</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 7__ ___ __ __"><span class="err" id="e-phone"></span></div>
+    <div class="f"><label for="phone">Телефон</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" value="+7 7" maxlength="16" placeholder="+7 7__ ___ __ __"><span class="err" id="e-phone"></span></div>
     <div class="f"><label for="date">Дата</label><input id="date" type="date"><span class="err" id="e-date"></span></div>
     <div class="f"><label for="time">Время</label><select id="time"></select></div>
     <div class="f full"><label id="gl">Гостей</label><div class="guests" role="group" aria-labelledby="gl" id="guests"></div></div>
@@ -280,6 +280,22 @@ footer a{color:var(--ink);font-weight:600}
     $('com').value = 'Хочу скидку 10% на день рождения';
   }));
 
+  const ph = $('phone');
+  const fmtPhone = v => {
+    let d = v.replace(/\D/g, '');
+    if (d[0] === '7' || d[0] === '8') d = d.slice(1);
+    if (!d.startsWith('7')) d = '7' + d;
+    d = d.slice(0, 10);
+    let out = '+7 ' + d.slice(0, 3);
+    if (d.length > 3) out += ' ' + d.slice(3, 6);
+    if (d.length > 6) out += ' ' + d.slice(6, 8);
+    if (d.length > 8) out += ' ' + d.slice(8, 10);
+    return out;
+  };
+  ph.addEventListener('input', () => { ph.value = fmtPhone(ph.value); });
+  ph.addEventListener('focus', () => { if (ph.value.length < 4) ph.value = '+7 7'; setTimeout(() => ph.setSelectionRange(ph.value.length, ph.value.length), 0); });
+  ph.addEventListener('keydown', e => { if ((e.key === 'Backspace' || e.key === 'Delete') && ph.value.length <= 4) e.preventDefault(); });
+
   const ruDate = v => { const [y, m, d] = v.split('-'); return new Date(+y, m - 1, +d).toLocaleDateString('ru-RU', { weekday: 'long', day: 'numeric', month: 'long' }); };
 
   $('f').addEventListener('submit', e => {
@@ -288,7 +304,7 @@ footer a{color:var(--ink);font-weight:600}
     const name = $('name').value.trim(), phone = $('phone').value.trim(), date = $('date').value;
     $('e-name').textContent = name ? '' : 'Укажите имя'; if (!name) ok = false;
     const digits = phone.replace(/\D/g, '');
-    $('e-phone').textContent = digits.length >= 10 ? '' : 'Укажите номер телефона'; if (digits.length < 10) ok = false;
+    $('e-phone').textContent = digits.length === 11 ? '' : 'Введите номер полностью: +7 7XX XXX XX XX'; if (digits.length !== 11) ok = false;
     $('e-date').textContent = date && date >= iso(today) ? '' : 'Выберите дату не раньше сегодняшней'; if (!(date && date >= iso(today))) ok = false;
     if (!ok) return;
     const lines = [
