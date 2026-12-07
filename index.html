@@ -29,6 +29,7 @@ p{margin:0 0 10px}.lead{font-size:17px;max-width:62ch;color:var(--soft)}
 .btn:hover{background:var(--red2)}
 .btn.big{min-height:62px;padding:0 36px;font-size:19px;box-shadow:0 8px 22px rgba(232,35,42,.3)}
 .btn.menu{background:var(--green);color:#fff}.btn.menu:hover{background:var(--green2)}
+.btn.deliv{background:#141414;color:#fff}.btn.deliv:hover{background:#000}
 .btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--green);outline-offset:2px}
 /* nav */
 nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
@@ -68,6 +69,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px
 .menucta{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 26px;border-radius:20px;background:var(--green);color:#fff;text-decoration:none}
 .menucta b{display:block;font:600 clamp(22px,2.6vw,30px) Oswald,sans-serif;margin-bottom:4px}
 .menucta .btn.menu{background:#fff;color:var(--green2)}
+.dcta{background:#141414;margin-top:12px}.dcta .btn{background:var(--red)}
 /* promo */
 .promo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:26px}
 .pc{border-radius:20px;padding:26px;background:var(--red);color:#fff;display:flex;flex-direction:column;gap:6px}
@@ -124,7 +126,7 @@ footer a{color:var(--ink);font-weight:600}
     <span class="tag">Талдыкорган, Назарбаева, 88</span>
     <h1>Забронируйте стол — мы подготовим вечер к вашему приходу</h1>
     <p class="lead">Три кухни под одной крышей: суши Katana, пицца, паста и гриль Rucola, десерты Max Cream и бар. Оставьте заявку за минуту, администратор подтвердит бронь в WhatsApp.</p>
-    <div class="row"><a class="btn big" href="#book">Забронировать стол</a><a class="btn menu" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Смотреть меню</a></div>
+    <div class="row"><a class="btn big" href="#book">Забронировать стол</a><a class="btn menu" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Смотреть меню</a><a class="btn deliv" href="https://maxcream.kamiqr.com/menu/delivery" target="_blank" rel="noopener">Заказать доставку</a></div>
     <div class="facts"><span><b>3 бренда</b>Katana, Rucola, Max Cream</span><span><b>1 минута</b>на заявку</span><span><b>1+1</b>по вторникам и четвергам</span></div>
   </div>
   <div class="scene">
@@ -156,6 +158,10 @@ footer a{color:var(--ink);font-weight:600}
     <span><b>Полное меню</b>Все блюда, цены и фото — Katana, Rucola, Max Cream и бар</span>
     <span class="btn menu">Открыть меню →</span>
   </a>
+  <a class="menucta dcta" href="https://maxcream.kamiqr.com/menu/delivery" target="_blank" rel="noopener">
+    <span><b>Доставка</b>Закажите блюда Katana, Rucola и Max Cream домой или в офис</span>
+    <span class="btn">Заказать доставку →</span>
+  </a>
 </div></section>
 
 <section class="band" id="promo"><div class="wrap">
@@ -185,6 +191,7 @@ footer a{color:var(--ink);font-weight:600}
     <div class="contacts">
       <span>WhatsApp: <a id="waText" href="#">—</a></span>
       <span>Меню: <a href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">открыть меню ресторана</a></span>
+      <span>Доставка: <a href="https://maxcream.kamiqr.com/menu/delivery" target="_blank" rel="noopener">заказать доставку</a></span>
       <span>Instagram: <a href="https://instagram.com/maxcream__restaurant">@maxcream__restaurant</a></span>
       <span>Адрес: Талдыкорган, ул. Назарбаева, 88</span>
     </div>
@@ -209,7 +216,7 @@ footer a{color:var(--ink);font-weight:600}
 
 <footer class="band" style="padding-block:28px"><div class="wrap">
   <span style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><img src="logo.jpg" alt="Katana / Rucola / Max Cream" width="1280" height="392" loading="lazy">Талдыкорган, ул. Назарбаева, 88</span>
-  <span style="display:flex;gap:18px"><a href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a href="https://instagram.com/maxcream__restaurant">Instagram</a></span>
+  <span style="display:flex;gap:18px"><a href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a href="https://maxcream.kamiqr.com/menu/delivery" target="_blank" rel="noopener">Доставка</a><a href="https://instagram.com/maxcream__restaurant">Instagram</a></span>
 </div></footer>
 <div class="tri"></div>
 <div class="mbar"><a class="btn menu" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Меню</a><a class="btn" href="#book">Забронировать</a></div>
