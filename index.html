@@ -81,12 +81,13 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px
 .menucta .btn.menu{background:#fff;color:var(--green2)}
 .dcta{background:#141414;margin-top:12px}.dcta .btn{background:var(--red)}
 /* promo */
-.promo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:26px}
+.promo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:26px}
 .pc{border-radius:20px;padding:26px;background:var(--red);color:#fff;display:flex;flex-direction:column;gap:6px}
 .pc:nth-child(2){background:var(--green)}
 .pc:nth-child(3){background:#141414}
+.pc.cb{background:#fff;color:var(--ink);border:3px solid var(--green)}.pc.cb .big{color:var(--green)}.pc.cb .btn{background:var(--green);color:#fff}
 .pc .day{font-size:14px;opacity:.9}.pc .big{font:600 clamp(36px,4vw,48px) Oswald,sans-serif;line-height:1}
-.pc .btn{background:#fff;color:var(--ink);align-self:flex-start;margin-top:12px}
+.pc .btn{background:#fff;color:var(--ink);align-self:flex-start;margin-top:auto;padding:0 22px;white-space:nowrap}.pc p{margin-bottom:14px}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:26px;counter-reset:s;list-style:none;padding:0}
 .steps li{counter-increment:s;background:var(--gray);border-radius:18px;padding:22px}
@@ -189,9 +190,10 @@ footer a{color:var(--ink);font-weight:600}
   <h2>Акции недели</h2>
   <p class="lead">Бронируйте заранее — на акции и праздники столы разбирают быстрее всего.</p>
   <div class="promo">
-    <div class="pc"><span class="day">Каждый вторник</span><span class="big">Рыба 1+1</span><p>Заказываете рыбу — вторая порция в подарок.</p><a class="btn" href="#book" data-day="2">Забронировать на вторник</a></div>
-    <div class="pc"><span class="day">Каждый четверг</span><span class="big">Стейк 1+1</span><p>Заказываете стейк — второй в подарок.</p><a class="btn" href="#book" data-day="4">Забронировать на четверг</a></div>
-    <div class="pc"><span class="day">В ваш день рождения</span><span class="big">−10%</span><p>Скидка 10% на счёт именинника.</p><a class="btn" href="#book" data-bday>Забронировать на день рождения</a></div>
+    <div class="pc"><span class="day">Каждый вторник</span><span class="big">Рыба 1+1</span><p>Заказываете рыбу — вторая порция в подарок.</p><a class="btn" href="#book" data-day="2">Бронь на вторник</a></div>
+    <div class="pc"><span class="day">Каждый четверг</span><span class="big">Стейк 1+1</span><p>Заказываете стейк — второй в подарок.</p><a class="btn" href="#book" data-day="4">Бронь на четверг</a></div>
+    <div class="pc"><span class="day">В ваш день рождения</span><span class="big">−10%</span><p>Скидка 10% на счёт именинника.</p><a class="btn" href="#book" data-bday>Бронь на день рождения</a></div>
+    <div class="pc cb"><span class="day">Каждый день</span><span class="big">Кэшбэк 5%</span><p>С любого чека 5% возвращается вам кэшбэком.</p><a class="btn" href="#book">Забронировать</a></div>
   </div>
 </div></section>
 
