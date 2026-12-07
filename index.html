@@ -143,7 +143,7 @@ footer a{color:var(--ink);font-weight:600}
   <div>
     <img class="herologo" src="logo.jpg" alt="Katana sushi, Rucola — пицца, паста, гриль, Max Cream" width="1280" height="392">
     <span class="tag">Талдыкорган, Назарбаева, 88</span>
-    <h1>Забронируйте стол — мы подготовим вечер к вашему приходу</h1>
+    <h1>Забронируйте стол — мы всё подготовим к вашему приходу</h1>
     <p class="lead">Три кухни под одной крышей: суши Katana, пицца, паста и гриль Rucola, десерты Max Cream и бар. Оставьте заявку за минуту, администратор подтвердит бронь в WhatsApp.</p>
     <div class="row"><a class="btn big" href="#book">Забронировать стол</a><a class="btn menu" href="https://guest-menu.loyaltering.online/d41e9cf9-ccdf-4632-92ef-f9d6c547ce21/account" target="_blank" rel="noopener">Смотреть меню</a><a class="btn deliv" href="https://maxcream.kamiqr.com/menu/delivery" target="_blank" rel="noopener">Заказать доставку</a></div>
     <div class="facts"><span><b>3 бренда</b>Katana, Rucola, Max Cream</span><span><b>1 минута</b>на заявку</span><span><b>1+1</b>по вторникам и четвергам</span></div>
@@ -201,7 +201,7 @@ footer a{color:var(--ink);font-weight:600}
   <h2>Как проходит бронь</h2>
   <ol class="steps">
     <li><b>Заполните форму</b><span>Дата, время, число гостей и повод.</span></li>
-    <li><b>Отправьте в WhatsApp</b><span>Заявка откроется готовым сообщением — останется нажать «Отправить».</span></li>
+    <li><b>Нажмите «Отправить»</b><span>WhatsApp сразу откроется с готовым сообщением — останется отправить его.</span></li>
     <li><b>Получите подтверждение</b><span>Администратор ответит и закрепит за вами стол.</span></li>
     <li><b>Приходите</b><span>Стол будет готов к вашему времени.</span></li>
   </ol>
@@ -227,10 +227,10 @@ footer a{color:var(--ink);font-weight:600}
     <div class="f full"><label id="gl">Гостей</label><div class="guests" role="group" aria-labelledby="gl" id="guests"></div></div>
     <div class="f full"><label for="occ">Повод</label><select id="occ"><option>Просто ужин</option><option>День рождения</option><option>Свидание</option><option>Деловая встреча</option><option>Семейный праздник</option><option>Банкет</option></select></div>
     <div class="f full"><label for="com">Комментарий</label><textarea id="com" placeholder="Пожелания по столу, детский стул, торт…"></textarea></div>
-    <button class="btn" type="submit" style="grid-column:1/-1">Отправить заявку</button>
+    <button class="btn" type="submit" style="grid-column:1/-1">Отправить заявку в WhatsApp</button>
     <p class="note">Бронь действует после подтверждения администратором.</p>
     <div class="done" id="done" aria-live="polite">
-      <b>Заявка готова</b>
+      <b>Если WhatsApp не открылся, нажмите кнопку ниже</b>
       <pre id="msg"></pre>
       <div class="row"><a class="btn" id="waBtn" href="#">Отправить в WhatsApp</a><button class="btn ghost" type="button" id="copy">Скопировать текст</button></div>
     </div>
@@ -323,7 +323,7 @@ footer a{color:var(--ink);font-weight:600}
     $('msg').textContent = text;
     $('waBtn').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
     $('done').classList.add('on');
-    $('done').scrollIntoView({ block: 'nearest' });
+    window.location.href = $('waBtn').href;
   });
 
   $('copy').addEventListener('click', async () => {
