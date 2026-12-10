@@ -122,7 +122,7 @@ nav.tabs button[aria-current=page] svg{stroke:var(--red)}
   <input class="search" id="q" type="search" placeholder="Найти блюдо" aria-label="Найти блюдо">
   <div class="pills" id="pills" role="group" aria-label="Кухня"></div>
   <div id="dishes" style="display:flex;flex-direction:column;gap:10px"></div>
-  <p class="muted">Пример меню. Настоящие блюда, фото и цены подтянутся из iiko.</p>
+  <p class="muted" id="menuNote">Пример меню. Настоящие блюда, фото и цены подтянутся из iiko.</p>
 </main>
 
 <main id="v-card" hidden>
@@ -225,8 +225,29 @@ nav.tabs button[aria-current=page] svg{stroke:var(--red)}
   show(TABS.some(t => t[0] === start) ? start : 'home');
 
   /* ---------- меню ---------- */
+  let MENU_LIVE = null;
   let kitchen = 'Katana';
+  const fmt = n => n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₸';
+  const drawLive = () => {
+    const kitchens = [...new Set(MENU_LIVE.categories.map(c => c.kitchen))];
+    if (!kitchens.includes(kitchen)) kitchen = kitchens[0];
+    $('pills').innerHTML = kitchens.map(k => `<button class="pill" type="button" data-k="${esc(k)}" aria-pressed="${k === kitchen}">${esc(k)}</button>`).join('');
+    const q = $('q').value.trim().toLowerCase();
+    let i = 0, html = '';
+    for (const c of MENU_LIVE.categories) {
+      if (!q && c.kitchen !== kitchen) continue;
+      const items = c.items.filter(d => !q || (d.name + ' ' + d.desc).toLowerCase().includes(q));
+      if (!items.length) continue;
+      html += `<div class="cat">${esc(c.name)}</div>` + items.map(d => {
+        const ph = d.img && /^https:\/\//.test(d.img) ? `<img class="ph" src="${esc(d.img)}" alt="" loading="lazy" style="object-fit:cover;background:#ddd">` : `<div class="ph" style="background:${TINT[i % 4]}">Фото</div>`;
+        i++;
+        return `<div class="dish">${ph}<div><b>${esc(d.name)}</b><span>${esc(d.desc)}</span></div><div class="price">${esc(fmt(d.price))}</div></div>`;
+      }).join('');
+    }
+    $('dishes').innerHTML = html || '<p class="muted">Ничего не нашлось.</p>';
+  };
   const drawMenu = () => {
+    if (MENU_LIVE) return drawLive();
     $('pills').innerHTML = Object.keys(MENU).map(k => `<button class="pill" type="button" data-k="${esc(k)}" aria-pressed="${k === kitchen}">${esc(k)}</button>`).join('');
     const q = $('q').value.trim().toLowerCase();
     const src = q ? Object.values(MENU).reduce((a, c) => Object.assign(a, c), {}) : MENU[kitchen];
@@ -241,6 +262,13 @@ nav.tabs button[aria-current=page] svg{stroke:var(--red)}
   $('pills').addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (b) { kitchen = b.dataset.k; $('q').value = ''; drawMenu(); } });
   $('q').addEventListener('input', drawMenu);
   drawMenu();
+  fetch('menu.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(m => {
+    if (!m || !m.categories || !m.categories.length) return;
+    MENU_LIVE = m;
+    const d = new Date(m.updated);
+    $('menuNote').textContent = 'Меню и цены из iiko, обновлено ' + d.toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' }) + '.';
+    drawMenu();
+  }).catch(() => {});
 
   /* ---------- сторис ---------- */
   let si = 0;

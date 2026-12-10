@@ -1,0 +1,26 @@
+name: Обновить меню из iiko
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 0 * * *"   # каждый день в 05:17 по Алматы
+permissions:
+  contents: write
+jobs:
+  menu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Выгрузить меню
+        env:
+          IIKO_API_LOGIN: ${{ secrets.IIKO_API_LOGIN }}
+          IIKO_ORG_NAME: ${{ vars.IIKO_ORG_NAME }}
+        run: python scripts/fetch_menu.py
+      - name: Сохранить, если меню изменилось
+        run: |
+          git config user.name "menu-bot"
+          git config user.email "menu-bot@users.noreply.github.com"
+          git add app/menu.json
+          git diff --cached --quiet || (git commit -m "Меню обновлено из iiko" && git push)
