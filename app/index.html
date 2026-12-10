@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Max Cream">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Katana · Rucola · Max Cream</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Manrope:wght@400;600;700;800&display=swap">
+<style>
+:root{--ink:#141414;--soft:#5a5a5a;--red:#e8232a;--green:#2f9e44;--gray:#f5f5f3;--line:#ececea}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif}
+button{font-family:inherit;cursor:pointer}
+a{color:inherit}
+.app{max-width:520px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column;padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+.tri{height:5px;background:linear-gradient(90deg,var(--green) 0 33.3%,#fff 33.3% 66.6%,var(--red) 66.6%)}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:calc(8px + env(safe-area-inset-top)) 16px 8px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+header img{height:38px;width:auto;display:block}
+.chip{min-height:38px;min-width:44px;border-radius:999px;border:1px solid #dcdcd8;background:#fff;font-weight:700;font-size:13px}
+main{padding:16px;display:flex;flex-direction:column;gap:18px}
+h1,h2{font-family:Oswald,Impact,sans-serif;font-weight:600;margin:0;line-height:1.1}
+h1{font-size:28px}h2{font-size:22px}
+.muted{color:var(--soft);font-size:13px;margin:0}
+.stories{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.stories::-webkit-scrollbar{display:none}
+.story{flex:none;width:72px;display:flex;flex-direction:column;align-items:center;gap:6px;border:0;background:none;padding:0}
+.ring{width:66px;height:66px;border-radius:50%;padding:3px;background:conic-gradient(var(--green) 0 50%,var(--red) 50%)}
+.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid #fff;display:block}
+.story span{font-size:11px;font-weight:700;text-align:center;line-height:1.2}
+.bcard{border-radius:20px;background:var(--ink);color:#fff;padding:18px;position:relative;overflow:hidden;text-decoration:none;display:block;border:0;width:100%;text-align:left}
+.bcard::after{content:"";position:absolute;right:0;top:0;bottom:0;width:10px;background:linear-gradient(180deg,var(--green) 0 33%,#fff 33% 66%,var(--red) 66%)}
+.bcard small{color:#b5b5b5;font-weight:600;font-size:12px}
+.bcard b{display:block;font:600 26px/1.15 Oswald,sans-serif;margin:4px 0}
+.bcard p{margin:0;color:#d8d8d8;font-size:13px}
+.quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.quick a,.quick button{min-height:76px;border-radius:16px;border:0;color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center;text-decoration:none}
+.promo{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:16px;border:1px solid var(--line)}
+.badge{flex:none;width:54px;height:54px;border-radius:14px;color:#fff;display:grid;place-items:center;font:600 16px Oswald,sans-serif}
+.promo b{display:block;font-size:15px}.promo span{font-size:13px;color:var(--soft)}
+.pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;position:sticky;top:59px;background:#fff;padding:6px 0;z-index:3}
+.pills::-webkit-scrollbar{display:none}
+.pill{flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid #dcdcd8;background:#fff;font-weight:700;font-size:14px;color:var(--ink)}
+.pill[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.search{min-height:46px;border-radius:12px;border:1.5px solid #dcdcd8;background:var(--gray);padding:0 14px;font:16px Manrope,sans-serif;width:100%}
+.cat{font:600 18px Oswald,sans-serif;margin:6px 0 0}
+.dish{display:flex;gap:12px;align-items:center;padding:10px;border-radius:16px;background:var(--gray)}
+.ph{flex:none;width:68px;height:68px;border-radius:12px;display:grid;place-items:center;color:#fff;font:600 12px Oswald,sans-serif}
+.dish b{display:block;font-size:15px}.dish span{font-size:12px;color:var(--soft)}
+.price{flex:none;font:600 16px Oswald,sans-serif;white-space:nowrap;margin-left:auto}
+.soon{border-radius:20px;background:var(--gray);padding:20px;display:flex;flex-direction:column;gap:10px}
+.btn{min-height:50px;border-radius:999px;border:0;background:var(--red);color:#fff;font-weight:800;font-size:15px;padding:0 22px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn.green{background:var(--green)}.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;padding:0 14px;border-radius:14px;background:var(--gray)}
+.row span{color:var(--soft);font-size:14px}
+.note{padding:12px 14px;border-radius:12px;font-size:14px;font-weight:600}
+.note.ok{background:#e9f6ec;color:#1f6b30}.note.warn{background:#fff4e5;color:#8a4b00}
+.soc{display:flex;gap:8px}
+.soc a{width:44px;height:44px;border-radius:11px;display:grid;place-items:center}
+.soc svg{width:22px;height:22px}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:9;background:rgba(255,255,255,.97);border-top:1px solid var(--line);padding:6px 6px calc(8px + env(safe-area-inset-bottom));backdrop-filter:blur(6px)}
+nav.tabs div{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+nav.tabs button{min-height:54px;border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#7a7a7a;font-size:11px;font-weight:700}
+nav.tabs svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav.tabs button[aria-current=page]{color:var(--ink)}
+nav.tabs button[aria-current=page] svg{stroke:var(--red)}
+.viewer{position:fixed;inset:0;z-index:20;background:#000;display:none;flex-direction:column}
+.viewer.on{display:flex}
+.viewer video{flex:1;width:100%;height:100%;object-fit:contain;min-height:0}
+.viewer .bars{position:absolute;top:calc(10px + env(safe-area-inset-top));left:10px;right:56px;display:flex;gap:4px}
+.viewer .bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden;position:relative}
+.viewer .bars i b{position:absolute;inset:0;width:0;background:#fff}
+.viewer .x{position:absolute;top:calc(2px + env(safe-area-inset-top));right:6px;width:44px;height:44px;border:0;background:none;color:#fff;font-size:30px;line-height:1}
+.viewer .tap{position:absolute;top:60px;bottom:0;width:40%;border:0;background:none}
+.viewer .tap.l{left:0}.viewer .tap.r{right:0}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:15;background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.2);padding:20px 18px calc(20px + env(safe-area-inset-bottom));max-width:520px;margin:0 auto;display:none}
+.sheet.on{display:block}
+.sheet ol{margin:10px 0 14px;padding-left:20px}.sheet li{margin-bottom:6px}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="tri"></div>
+<div class="app">
+<header>
+  <img src="../logo.jpg" alt="Katana / Rucola / Max Cream" width="1280" height="392">
+  <button class="chip" id="installBtn" type="button">Установить</button>
+</header>
+
+<main id="v-home">
+  <div class="stories" id="stories"></div>
+  <button class="bcard" type="button" data-go="card">
+    <small>Бонусная карта</small>
+    <b>Кэшбэк 5% с каждого чека</b>
+    <p>Скоро здесь будут ваш баланс и QR-код для кассы</p>
+  </button>
+  <div class="quick">
+    <button type="button" data-go="menu" style="background:var(--green)">Меню</button>
+    <a href="https://maxcream.kamiqr.com/menu/delivery/list" target="_blank" rel="noopener" style="background:var(--ink)">Доставка</a>
+    <a href="../#book" style="background:var(--red)">Бронь</a>
+  </div>
+  <section>
+    <h2 style="margin-bottom:10px">Акции недели</h2>
+    <div id="promos" style="display:flex;flex-direction:column;gap:10px"></div>
+  </section>
+  <section style="display:flex;flex-direction:column;gap:10px">
+    <h2>Мы на связи</h2>
+    <p class="muted">Талдыкорган, ул. Назарбаева, 88</p>
+    <div class="soc" id="soc"></div>
+  </section>
+</main>
+
+<main id="v-menu" hidden>
+  <h1>Меню</h1>
+  <input class="search" id="q" type="search" placeholder="Найти блюдо" aria-label="Найти блюдо">
+  <div class="pills" id="pills" role="group" aria-label="Кухня"></div>
+  <div id="dishes" style="display:flex;flex-direction:column;gap:10px"></div>
+  <p class="muted">Пример меню. Настоящие блюда, фото и цены подтянутся из iiko.</p>
+</main>
+
+<main id="v-card" hidden>
+  <h1>Моя карта</h1>
+  <div class="bcard" style="cursor:default">
+    <small>Бонусная программа</small>
+    <b>Кэшбэк 5% · −10% в день рождения</b>
+    <p>Баланс бонусов, уровень и QR-код для кассы появятся здесь после подключения к iikoCard.</p>
+  </div>
+  <div class="soon">
+    <b>Скоро</b>
+    <p class="muted" style="font-size:14px">Вход по номеру телефона, ваш баланс и история визитов, карта в Apple Wallet и Google Wallet.</p>
+  </div>
+  <a class="btn" href="../#book">Забронировать стол</a>
+</main>
+
+<main id="v-profile" hidden>
+  <h1>Профиль</h1>
+  <div class="soon" style="background:#fff;border:1px solid var(--line)">
+    <b>Уведомления об акциях</b>
+    <p class="muted" style="font-size:14px">Узнавайте первыми про «рыбу 1+1», «стейк 1+1» и новинки.</p>
+    <button class="btn green" id="pushBtn" type="button">Включить уведомления</button>
+    <div id="pushMsg"></div>
+  </div>
+  <div class="row"><b>Установить на телефон</b><button class="chip" type="button" id="installBtn2">Как?</button></div>
+  <div class="row"><b>Адрес</b><span>Назарбаева, 88</span></div>
+  <div class="row"><b>Бронь в WhatsApp</b><a href="https://wa.me/77053748678" style="font-weight:700;color:var(--green)">+7 705 374 86 78</a></div>
+</main>
+</div>
+
+<nav class="tabs" aria-label="Разделы"><div id="tabs"></div></nav>
+
+<div class="viewer" id="viewer" role="dialog" aria-label="Истории">
+  <div class="bars" id="bars"></div>
+  <video id="vv" playsinline muted autoplay></video>
+  <button class="tap l" type="button" aria-label="Предыдущая" id="vPrev"></button>
+  <button class="tap r" type="button" aria-label="Следующая" id="vNext"></button>
+  <button class="x" type="button" aria-label="Закрыть" id="vClose">×</button>
+</div>
+
+<div class="sheet" id="sheet" role="dialog" aria-label="Как установить">
+  <h2>Установите приложение</h2>
+  <ol id="howto"></ol>
+  <button class="btn" type="button" id="sheetClose" style="width:100%">Понятно</button>
+</div>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  /* ---------- данные (пример до подключения iiko) ---------- */
+  const STORIES = [
+    { src: '../v1.mp4', poster: '../v1.jpg', label: 'Новинки' },
+    { src: '../v2.mp4', poster: '../v2.jpg', label: 'Стейк 1+1' },
+    { src: '../v3.mp4', poster: '../v3.jpg', label: 'Наша кухня' },
+    { src: '../v4.mp4', poster: '../v4.jpg', label: 'Акции' }
+  ];
+  const PROMOS = [
+    { badge: '1+1', title: 'Рыба 1+1', when: 'Каждый вторник', bg: 'var(--red)' },
+    { badge: '1+1', title: 'Стейк 1+1', when: 'Каждый четверг', bg: 'var(--green)' },
+    { badge: '−10%', title: 'Скидка в день рождения', when: 'На счёт именинника', bg: 'var(--ink)' },
+    { badge: '5%', title: 'Кэшбэк с любого чека', when: 'Каждый день', bg: '#b07848' }
+  ];
+  const MENU = {
+    'Katana': { 'Роллы': [['Филадельфия', 'Лосось, сливочный сыр'], ['Калифорния', 'Краб, авокадо, тобико']], 'Жареные роллы': [['Темпура с лососем', 'Хрустящий кляр']], 'Удон': [['Удон с курицей', 'Соус терияки']] },
+    'Rucola': { 'Пицца': [['Пицца 4 сыра', 'Печь Morello Forni']], 'Паста': [['Паста карбонара', 'Бекон, пармезан']], 'Блюда на гриле': [['Стейк рибай', 'Гриль'], ['Сибас на гриле', 'С овощами']], 'Завтраки': [['Сырники', 'Со сметаной']] },
+    'Max Cream': { 'Мороженое': [['Джелато', 'Вкус на выбор']], 'Вафли BORK': [['Вафли с мороженым', 'Ягодный соус']], 'Молочные коктейли': [['Клубничный', '0,4 л']] },
+    'Бар': { 'Лимонады': [['Манго-маракуйя', '1 л']], 'Раф': [['Раф карамельный', '0,3 л']], 'Чай': [['Облепиховый', '0,5 л']] }
+  };
+  const TINT = ['var(--red)', 'var(--green)', 'var(--ink)', '#b07848'];
+  const SOC = [
+    ['Instagram', 'https://www.instagram.com/maxcream__restaurant', 'linear-gradient(45deg,#f9a825,#e8232a 45%,#a020c8)', '<rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16.8" cy="7.2" r="1.2" fill="#fff"/>'],
+    ['TikTok', 'https://www.tiktok.com/@maxcream_restaura', '#141414', '<path d="M13.5 4v10.2a2.8 2.8 0 1 1-2.8-2.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5 4c.4 2.4 2 4 4.5 4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'],
+    ['2ГИС', 'https://2gis.kz/almaty/geo/70000001071534729', '#19aa1e', '<text x="12" y="15.5" text-anchor="middle" font-family="Manrope,Arial" font-weight="800" font-size="9" fill="#fff">2GIS</text>'],
+    ['Яндекс Карты', 'https://yandex.ru/maps/org/makskrim_rukola_katana/84374439691', '#fc3f1d', '<path d="M12 3.5a5.5 5.5 0 0 0-5.5 5.5c0 4 5.5 11.5 5.5 11.5s5.5-7.5 5.5-11.5A5.5 5.5 0 0 0 12 3.5Z" fill="#fff"/><circle cx="12" cy="9" r="2.2" fill="#fc3f1d"/>']
+  ];
+
+  /* ---------- главная ---------- */
+  $('stories').innerHTML = STORIES.map((s, i) => `<button class="story" type="button" data-i="${i}"><div class="ring"><img src="${s.poster}" alt=""></div><span>${esc(s.label)}</span></button>`).join('');
+  $('promos').innerHTML = PROMOS.map(p => `<div class="promo"><div class="badge" style="background:${p.bg}">${esc(p.badge)}</div><div><b>${esc(p.title)}</b><span>${esc(p.when)}</span></div></div>`).join('');
+  $('soc').innerHTML = SOC.map(([n, u, bg, g]) => `<a href="${u}" target="_blank" rel="noopener" aria-label="${n}" title="${n}" style="background:${bg}"><svg viewBox="0 0 24 24" aria-hidden="true">${g}</svg></a>`).join('');
+
+  /* ---------- вкладки ---------- */
+  const TABS = [
+    ['home', 'Главная', '<path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>'],
+    ['menu', 'Меню', '<path d="M4 6h16M4 12h16M4 18h10"/>'],
+    ['card', 'Карта', '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/>'],
+    ['profile', 'Профиль', '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>']
+  ];
+  $('tabs').innerHTML = TABS.map(([id, l, g]) => `<button type="button" data-go="${id}"><svg viewBox="0 0 24 24" aria-hidden="true">${g}</svg>${l}</button>`).join('');
+  const show = id => {
+    for (const [t] of TABS) $('v-' + t).hidden = t !== id;
+    document.querySelectorAll('#tabs button').forEach(b => b.dataset.go === id ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
+    if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+    window.scrollTo(0, 0);
+  };
+  document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { e.preventDefault(); show(b.dataset.go); } });
+  const start = (location.hash || '#home').slice(1);
+  show(TABS.some(t => t[0] === start) ? start : 'home');
+
+  /* ---------- меню ---------- */
+  let kitchen = 'Katana';
+  const drawMenu = () => {
+    $('pills').innerHTML = Object.keys(MENU).map(k => `<button class="pill" type="button" data-k="${esc(k)}" aria-pressed="${k === kitchen}">${esc(k)}</button>`).join('');
+    const q = $('q').value.trim().toLowerCase();
+    const src = q ? Object.values(MENU).reduce((a, c) => Object.assign(a, c), {}) : MENU[kitchen];
+    let i = 0, html = '';
+    for (const [cat, list] of Object.entries(src)) {
+      const items = list.filter(d => !q || (d[0] + ' ' + d[1]).toLowerCase().includes(q));
+      if (!items.length) continue;
+      html += `<div class="cat">${esc(cat)}</div>` + items.map(d => `<div class="dish"><div class="ph" style="background:${TINT[i++ % 4]}">Фото</div><div><b>${esc(d[0])}</b><span>${esc(d[1])}</span></div><div class="price">— ₸</div></div>`).join('');
+    }
+    $('dishes').innerHTML = html || '<p class="muted">Ничего не нашлось.</p>';
+  };
+  $('pills').addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (b) { kitchen = b.dataset.k; $('q').value = ''; drawMenu(); } });
+  $('q').addEventListener('input', drawMenu);
+  drawMenu();
+
+  /* ---------- сторис ---------- */
+  let si = 0;
+  const vv = $('vv');
+  $('bars').innerHTML = STORIES.map(() => '<i><b></b></i>').join('');
+  const bars = [...$('bars').querySelectorAll('b')];
+  const openStory = i => {
+    if (i < 0) i = 0;
+    if (i >= STORIES.length) return closeStory();
+    si = i; bars.forEach((b, k) => b.style.width = k < i ? '100%' : '0');
+    vv.src = STORIES[i].src; vv.poster = STORIES[i].poster;
+    $('viewer').classList.add('on');
+    const p = vv.play(); if (p) p.catch(() => {});
+  };
+  const closeStory = () => { vv.pause(); vv.removeAttribute('src'); vv.load(); $('viewer').classList.remove('on'); };
+  vv.addEventListener('timeupdate', () => { if (vv.duration) bars[si].style.width = (vv.currentTime / vv.duration * 100) + '%'; });
+  vv.addEventListener('ended', () => openStory(si + 1));
+  $('stories').addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b) openStory(+b.dataset.i); });
+  $('vNext').addEventListener('click', () => openStory(si + 1));
+  $('vPrev').addEventListener('click', () => openStory(si - 1));
+  $('vClose').addEventListener('click', closeStory);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeStory(); $('sheet').classList.remove('on'); } });
+
+  /* ---------- установка на телефон ---------- */
+  const ua = navigator.userAgent;
+  const isIOS = /iPhone|iPad|iPod/.test(ua);
+  const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  let deferred = null;
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; });
+  const howto = () => {
+    $('howto').innerHTML = isIOS
+      ? '<li>Откройте эту страницу в <b>Safari</b>.</li><li>Нажмите кнопку <b>«Поделиться»</b> внизу экрана.</li><li>Выберите <b>«На экран «Домой»»</b> и нажмите <b>«Добавить»</b>.</li>'
+      : '<li>Нажмите <b>⋮</b> в правом верхнем углу браузера.</li><li>Выберите <b>«Установить приложение»</b> или <b>«Добавить на главный экран»</b>.</li>';
+    $('sheet').classList.add('on');
+  };
+  const install = async () => {
+    if (deferred) { deferred.prompt(); try { await deferred.userChoice; } catch (e) {} deferred = null; return; }
+    howto();
+  };
+  if (standalone) $('installBtn').hidden = true;
+  $('installBtn').addEventListener('click', install);
+  $('installBtn2').addEventListener('click', install);
+  $('sheetClose').addEventListener('click', () => $('sheet').classList.remove('on'));
+
+  /* ---------- уведомления ---------- */
+  const pushMsg = (t, cls) => { $('pushMsg').innerHTML = `<div class="note ${cls}">${t}</div>`; };
+  const refreshPush = () => {
+    if (!('Notification' in window)) return;
+    if (Notification.permission === 'granted') { $('pushBtn').textContent = 'Уведомления включены'; $('pushBtn').disabled = true; }
+  };
+  $('pushBtn').addEventListener('click', async () => {
+    if (isIOS && !standalone) { pushMsg('На iPhone уведомления работают, когда приложение добавлено на экран «Домой». Сначала установите его.', 'warn'); return howto(); }
+    if (!('Notification' in window) || !('serviceWorker' in navigator)) return pushMsg('Этот браузер не поддерживает уведомления.', 'warn');
+    let perm;
+    try { perm = await Notification.requestPermission(); } catch (e) { perm = 'denied'; }
+    if (perm !== 'granted') return pushMsg('Уведомления не разрешены. Их можно включить в настройках телефона.', 'warn');
+    try {
+      const reg = await navigator.serviceWorker.ready;
+      await reg.showNotification('Katana · Rucola · Max Cream', { body: 'Готово! Будем сообщать об акциях и новинках.', icon: 'icon-192.png', badge: 'icon-192.png' });
+    } catch (e) {}
+    pushMsg('Уведомления включены. Спасибо!', 'ok'); refreshPush();
+  });
+  refreshPush();
+
+  /* ---------- офлайн ---------- */
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>
