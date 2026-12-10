@@ -11,10 +11,19 @@ if not URL.endswith("/resto"):
     URL = URL.split("/resto")[0] + "/resto"
 ctx = ssl.create_default_context()
 
+import urllib.error
+print("Сервер:", URL.split("//")[-1].split("/")[0])
+
 def get(path, **params):
     q = urllib.parse.urlencode(params)
-    with urllib.request.urlopen(f"{URL}{path}?{q}", timeout=90, context=ctx) as r:
-        return r.read().decode("utf-8")
+    try:
+        with urllib.request.urlopen(urllib.request.Request(f"{URL}{path}?{q}", headers={"User-Agent": "maxcream-menu/1.0"}), timeout=90, context=ctx) as r:
+            return r.read().decode("utf-8")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")[:400].replace(LOGIN, "***")
+        sys.exit(f"Шаг {path}: HTTP {e.code}. Ответ сервера iiko: {body or '(пусто)'}")
+    except urllib.error.URLError as e:
+        sys.exit(f"Шаг {path}: не удалось подключиться к серверу ({e.reason})")
 
 key = get("/api/auth", login=LOGIN, **{"pass": hashlib.sha1(PASS.encode()).hexdigest()}).strip()
 try:
