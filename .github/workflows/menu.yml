@@ -15,9 +15,13 @@ jobs:
           python-version: "3.12"
       - name: Выгрузить меню
         env:
+          IIKO_URL: ${{ secrets.IIKO_URL }}
+          IIKO_LOGIN: ${{ secrets.IIKO_LOGIN }}
+          IIKO_PASS: ${{ secrets.IIKO_PASS }}
           IIKO_API_LOGIN: ${{ secrets.IIKO_API_LOGIN }}
           IIKO_ORG_NAME: ${{ vars.IIKO_ORG_NAME }}
-        run: python scripts/fetch_menu.py
+        run: |
+          if [ -n "$IIKO_URL" ]; then python scripts/fetch_menu_server.py; else python scripts/fetch_menu.py; fi
       - name: Сохранить, если меню изменилось
         run: |
           git config user.name "menu-bot"
