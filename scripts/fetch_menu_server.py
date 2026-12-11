@@ -81,6 +81,10 @@ def path_of(gid):
         g = groups.get(g.get("parent"))
     return list(reversed(names))
 
+SKIP_TOP = ["ЧЕБУРЕЧ", "ДОСТАВКА", "ПОСУД", "СЕРТИФИКАТ", "ПРОЧЕЕ", "ТОВАР", "ТЕСТ", "ШОУ"]
+def clean(n):
+    return n.strip().lstrip("!").strip().capitalize() if n.strip().isupper() else n.strip().lstrip("!").strip()
+
 cats = {}
 for p in products:
     if p.get("deleted") or str(p.get("type", "")).upper() not in ("DISH", "GOODS"):
@@ -88,9 +92,15 @@ for p in products:
     if p.get("defaultIncludedInMenu") is False:
         continue
     price = p.get("defaultSalePrice") or 0
+    if not price:
+        continue
     chain = path_of(p.get("parent"))
     if chain:
-        kitchen, cat = chain[0]["name"].strip(), chain[-1]["name"].strip()
+        top_name = chain[0]["name"].strip()
+        if any(w in top_name.upper() for w in SKIP_TOP):
+            continue
+        main = chain[1] if (len(chain) > 2 and "МЕНЮ" in top_name.upper()) else chain[0]
+        kitchen, cat = clean(main["name"]), clean(chain[-1]["name"])
     elif groups:
         continue
     else:
