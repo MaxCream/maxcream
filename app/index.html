@@ -241,7 +241,7 @@ nav.tabs button[aria-current=page] svg{stroke:var(--red)}
       html += `<div class="cat">${esc(c.name)}</div>` + items.map(d => {
         const ph = d.img && /^https:\/\//.test(d.img) ? `<img class="ph" src="${esc(d.img)}" alt="" loading="lazy" style="object-fit:cover;background:#ddd">` : `<div class="ph" style="background:${TINT[i % 4]}">Фото</div>`;
         i++;
-        return `<div class="dish">${ph}<div><b>${esc(d.name)}</b><span>${esc(d.desc)}</span></div><div class="price">${esc(fmt(d.price))}</div></div>`;
+        return `<div class="dish">${ph}<div><b>${esc(d.name)}</b><span>${esc(d.desc)}</span></div><div class="price">${d.price ? esc(fmt(d.price)) : ""}</div></div>`;
       }).join('');
     }
     $('dishes').innerHTML = html || '<p class="muted">Ничего не нашлось.</p>';

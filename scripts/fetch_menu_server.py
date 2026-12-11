@@ -21,14 +21,52 @@ def get(path, **params):
             return r.read().decode("utf-8")
     except urllib.error.HTTPError as e:
         body = e.read().decode("utf-8", "replace")[:400].replace(LOGIN, "***")
-        sys.exit(f"Шаг {path}: HTTP {e.code}. Ответ сервера iiko: {body or '(пусто)'}")
+        raise RuntimeError(f"Шаг {path}: HTTP {e.code}. Ответ сервера iiko: {body or '(пусто)'}")
     except urllib.error.URLError as e:
         sys.exit(f"Шаг {path}: не удалось подключиться к серверу ({e.reason})")
 
-key = get("/api/auth", login=LOGIN, **{"pass": hashlib.sha1(PASS.encode()).hexdigest()}).strip()
+import xml.etree.ElementTree as ET
 try:
-    groups = {g["id"]: g for g in json.loads(get("/api/v2/entities/products/group/list", key=key)) if not g.get("deleted")}
-    products = json.loads(get("/api/v2/entities/products/list", key=key))
+    key = get("/api/auth", login=LOGIN, **{"pass": hashlib.sha1(PASS.encode()).hexdigest()}).strip()
+except RuntimeError as e:
+    sys.exit(str(e))
+
+def xml_items(text):
+    root = ET.fromstring(text)
+    out = []
+    for el in root:
+        out.append({c.tag: (c.text or "").strip() for c in el})
+    return out
+
+groups, products = {}, []
+try:
+    try:
+        groups = {g["id"]: g for g in json.loads(get("/api/v2/entities/products/group/list", key=key)) if not g.get("deleted")}
+        products = json.loads(get("/api/v2/entities/products/list", key=key))
+        print("Способ: v2 (полный)")
+    except RuntimeError as e:
+        print(e)
+        print("Пробуем способ только для чтения (v1)...")
+        raw = xml_items(get("/api/products", key=key, includeDeleted="false"))
+        if raw:
+            print("Поля товара в v1:", ", ".join(sorted(raw[0].keys())))
+        try:
+            gr = xml_items(get("/api/products/groups", key=key))
+            groups = {g.get("id"): {"id": g.get("id"), "name": g.get("name", ""), "parent": g.get("parentId") or g.get("parent")} for g in gr}
+        except Exception as ge:
+            print("Группы через v1 недоступны:", ge)
+        for r in raw:
+            price = r.get("defaultSalePrice") or r.get("price") or ""
+            products.append({
+                "name": r.get("name", ""), "description": r.get("description", ""),
+                "type": (r.get("productType") or r.get("type") or "").upper(),
+                "parent": r.get("parentId") or r.get("parent"),
+                "defaultSalePrice": float(price) if price.replace(".", "", 1).isdigit() else 0,
+                "deleted": r.get("deleted") == "true",
+            })
+        print("Способ: v1 (только чтение)")
+except RuntimeError as e:
+    sys.exit(str(e))
 finally:
     try:
         get("/api/logout", key=key)  # освобождаем лицензию
@@ -49,13 +87,14 @@ for p in products:
         continue
     if p.get("defaultIncludedInMenu") is False:
         continue
-    price = p.get("defaultSalePrice")
-    if not price:
-        continue
+    price = p.get("defaultSalePrice") or 0
     chain = path_of(p.get("parent"))
-    if not chain:
+    if chain:
+        kitchen, cat = chain[0]["name"].strip(), chain[-1]["name"].strip()
+    elif groups:
         continue
-    kitchen, cat = chain[0]["name"].strip(), chain[-1]["name"].strip()
+    else:
+        kitchen, cat = "Меню", "Блюда"
     key2 = (kitchen, cat)
     cats.setdefault(key2, {"kitchen": kitchen, "name": cat, "items": []})
     cats[key2]["items"].append({"name": p["name"].strip(), "desc": (p.get("description") or "").strip()[:200], "price": round(float(price)), "img": None})
