@@ -14,6 +14,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Выгрузить меню
+        continue-on-error: true
         env:
           IIKO_URL: ${{ secrets.IIKO_URL }}
           IIKO_LOGIN: ${{ secrets.IIKO_LOGIN }}
@@ -22,9 +23,13 @@ jobs:
           IIKO_ORG_NAME: ${{ vars.IIKO_ORG_NAME }}
         run: |
           if [ -n "$IIKO_URL" ]; then python scripts/fetch_menu_server.py; else python scripts/fetch_menu.py; fi
+      - name: Разложить по разделам Rucola / Katana / Max Cream / Бар
+        run: |
+          pip install --quiet pillow
+          python scripts/build_menu.py
       - name: Сохранить, если меню изменилось
         run: |
           git config user.name "menu-bot"
           git config user.email "menu-bot@users.noreply.github.com"
-          git add app/menu.json
+          git add app/menu.json app/img
           git diff --cached --quiet || (git commit -m "Меню обновлено из iiko" && git push)
