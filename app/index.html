@@ -327,8 +327,16 @@ nav.tabs button[aria-current=page] svg{stroke:var(--red)}
     if (perm !== 'granted') return pushMsg('Уведомления не разрешены. Их можно включить в настройках телефона.', 'warn');
     try {
       const reg = await navigator.serviceWorker.ready;
+      const cfg = await fetch('config.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
+      if (cfg && cfg.api) {
+        const { key } = await fetch(cfg.api + '/api/vapid').then(r => r.json());
+        const raw = Uint8Array.from(atob(key.replace(/-/g, '+').replace(/_/g, '/') + '='.repeat((4 - key.length % 4) % 4)), c => c.charCodeAt(0));
+        const sub = (await reg.pushManager.getSubscription()) || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: raw });
+        const res = await fetch(cfg.api + '/api/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ subscription: sub.toJSON() }) });
+        if (!res.ok) throw new Error('subscribe');
+      }
       await reg.showNotification('Katana · Rucola · Max Cream', { body: 'Готово! Будем сообщать об акциях и новинках.', icon: 'icon-192.png', badge: 'icon-192.png' });
-    } catch (e) {}
+    } catch (e) { return pushMsg('Не получилось включить уведомления. Попробуйте ещё раз позже.', 'warn'); }
     pushMsg('Уведомления включены. Спасибо!', 'ok'); refreshPush();
   });
   refreshPush();
