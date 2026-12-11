@@ -127,15 +127,7 @@ nav.tabs button[aria-current=page] svg{stroke:var(--red)}
 
 <main id="v-card" hidden>
   <h1>Моя карта</h1>
-  <div class="bcard" style="cursor:default">
-    <small>Бонусная программа</small>
-    <b>Кэшбэк 5% · −10% в день рождения</b>
-    <p>Баланс бонусов, уровень и QR-код для кассы появятся здесь после подключения к iikoCard.</p>
-  </div>
-  <div class="soon">
-    <b>Скоро</b>
-    <p class="muted" style="font-size:14px">Вход по номеру телефона, ваш баланс и история визитов, карта в Apple Wallet и Google Wallet.</p>
-  </div>
+  <div id="cardBox"></div>
   <a class="btn" href="../#book">Забронировать стол</a>
 </main>
 
@@ -269,6 +261,62 @@ nav.tabs button[aria-current=page] svg{stroke:var(--red)}
     $('menuNote').textContent = 'Меню и цены из iiko, обновлено ' + d.toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' }) + '.';
     drawMenu();
   }).catch(() => {});
+
+
+  /* ---------- бонусная карта ---------- */
+  const TK = 'mc_guest';
+  const store = { get: () => { try { return localStorage.getItem(TK); } catch (e) { return null; } }, set: v => { try { v ? localStorage.setItem(TK, v) : localStorage.removeItem(TK); } catch (e) {} } };
+  let api = null, phoneTyped = '';
+  const cfgP = fetch('config.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(c => { api = c && c.api; }).catch(() => {});
+  const fmtPhone = d => !d ? '' : '+7 ' + d.slice(1, 4) + ' ' + d.slice(4, 7) + ' ' + d.slice(7, 9) + ' ' + d.slice(9, 11);
+  const box = h => { $('cardBox').innerHTML = h; };
+  const soon = () => box('<div class="bcard" style="cursor:default"><small>Бонусная программа</small><b>Кэшбэк 5% · −10% в день рождения</b><p>Скоро здесь можно будет войти по номеру и увидеть свои бонусы.</p></div>');
+  const call = async (path, body) => {
+    const h = { 'Content-Type': 'application/json' }; const t = store.get(); if (t) h.Authorization = 'Bearer ' + t;
+    const r = await fetch(api + path, body ? { method: 'POST', headers: h, body: JSON.stringify(body) } : { headers: h });
+    const j = await r.json().catch(() => ({})); j._status = r.status; return j;
+  };
+  const askPhone = (err) => box(`<div class="soon" style="background:#fff;border:1px solid var(--line)"><b>Войдите, чтобы видеть бонусы</b><p class="muted" style="font-size:14px">Пришлём код в WhatsApp.</p>
+    <label for="cph" style="font-weight:700;font-size:14px">Телефон</label><input id="cph" class="search" type="tel" inputmode="tel" value="+7 7" autocomplete="tel">
+    ${err ? `<div class="note warn">${esc(err)}</div>` : ''}<button class="btn" id="cSend" type="button">Получить код</button></div>`);
+  const askCode = (err) => box(`<div class="soon" style="background:#fff;border:1px solid var(--line)"><b>Код из WhatsApp</b><p class="muted" style="font-size:14px">Отправили на ${esc(fmtPhone(phoneTyped))}</p>
+    <input id="ccode" class="search" inputmode="numeric" maxlength="4" placeholder="••••" style="font-size:24px;letter-spacing:10px;text-align:center" autocomplete="one-time-code">
+    ${err ? `<div class="note warn">${esc(err)}</div>` : ''}<button class="btn green" id="cVerify" type="button">Войти</button><button class="chip" id="cBack" type="button" style="border:0">Изменить номер</button></div>`);
+  const showCard = (g) => box(`<div class="bcard" style="cursor:default"><small>${esc(g.name || 'Гость')}${g.level ? ' · ' + esc(g.level) : ''}</small>
+    <b style="font-size:40px">${esc(Math.floor(g.balance || 0).toLocaleString('ru-RU'))} <span style="font-size:18px;color:#b5b5b5">бонусов</span></b>
+    <p>${esc(fmtPhone(g.phone))} · назовите номер официанту, чтобы списать или начислить бонусы</p></div>
+    <p class="muted">Кэшбэк 5% с каждого чека, −10% в день рождения.</p><button class="chip" id="cOut" type="button">Выйти</button>`);
+  const loadCard = async () => {
+    await cfgP;
+    if (!api) return soon();
+    if (!store.get()) return askPhone();
+    box('<p class="muted">Загружаем бонусы…</p>');
+    let r; try { r = await call('/api/me'); } catch (e) { return box('<div class="note warn">Нет связи. Проверьте интернет.</div>'); }
+    if (r._status === 401) { store.set(null); return askPhone(); }
+    if (r._status === 503) return soon();
+    if (r.notFound) return box('<div class="note warn">Этот номер ещё не участвует в бонусной программе. Назовите его официанту при следующем визите — карта создастся автоматически.</div><button class="chip" id="cOut" type="button">Выйти</button>');
+    if (r.error || r._status !== 200 || !r.phone) return box('<div class="note warn">Не удалось получить бонусы. Попробуйте позже.</div>');
+    showCard(r);
+  };
+  $('cardBox').addEventListener('input', e => { if (e.target.id === 'cph') { let d = e.target.value.replace(/\D/g, ''); if (d[0] === '7' || d[0] === '8') d = d.slice(1); if (d[0] !== '7') d = '7' + d; d = d.slice(0, 10); e.target.value = '+7 ' + d.slice(0, 3) + (d.length > 3 ? ' ' + d.slice(3, 6) : '') + (d.length > 6 ? ' ' + d.slice(6, 8) : '') + (d.length > 8 ? ' ' + d.slice(8, 10) : ''); } });
+  $('cardBox').addEventListener('click', async e => {
+    const id = e.target.id;
+    if (id === 'cSend') {
+      const d = $('cph').value.replace(/\D/g, '');
+      if (d.length !== 11) return askPhone('Введите номер полностью');
+      phoneTyped = d; e.target.disabled = true;
+      const r = await call('/api/otp/start', { phone: d }).catch(() => ({ error: 'Нет связи' }));
+      if (r._status === 503) return soon();
+      if (r.error) return askPhone(r.error);
+      askCode();
+    } else if (id === 'cVerify') {
+      e.target.disabled = true;
+      const r = await call('/api/otp/verify', { phone: phoneTyped, code: $('ccode').value }).catch(() => ({ error: 'Нет связи' }));
+      if (r.token) { store.set(r.token); loadCard(); } else askCode(r.error || 'Ошибка');
+    } else if (id === 'cBack') askPhone();
+    else if (id === 'cOut') { store.set(null); askPhone(); }
+  });
+  loadCard();
 
   /* ---------- сторис ---------- */
   let si = 0;

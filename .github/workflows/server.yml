@@ -14,6 +14,9 @@ jobs:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+      IIKO_API_LOGIN: ${{ secrets.IIKO_API_LOGIN }}
+      WAZZUP_API_KEY: ${{ secrets.WAZZUP_API_KEY }}
+      WAZZUP_CHANNEL_ID: ${{ secrets.WAZZUP_CHANNEL_ID }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -43,6 +46,9 @@ jobs:
           if [ -z "$URL" ]; then echo "::error::Не найден адрес сервера. Откройте раздел Workers в Cloudflare один раз, чтобы создать адрес workers.dev, и запустите снова."; exit 1; fi
           echo "url=$URL" >> "$GITHUB_OUTPUT"
           printf '%s' "$ADMIN_PASSWORD" | npx -y wrangler@3 secret put ADMIN_PASSWORD
+          for v in IIKO_API_LOGIN WAZZUP_API_KEY WAZZUP_CHANNEL_ID; do
+            if [ -n "${!v}" ]; then printf '%s' "${!v}" | npx -y wrangler@3 secret put "$v"; fi
+          done
       - name: Сообщить адрес приложению
         run: |
           printf '{"api":"%s"}\n' "${{ steps.deploy.outputs.url }}" > app/config.json

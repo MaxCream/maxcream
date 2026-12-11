@@ -92,7 +92,7 @@ function safeEqual(a, b) {
 /* ---------- ответы ---------- */
 const cors = (req) => {
   const o = req.headers.get('Origin');
-  return o === APP_ORIGIN ? { 'Access-Control-Allow-Origin': o, 'Access-Control-Allow-Methods': 'GET,POST,OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', Vary: 'Origin' } : {};
+  return o === APP_ORIGIN ? { 'Access-Control-Allow-Origin': o, 'Access-Control-Allow-Methods': 'GET,POST,OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type, Authorization', Vary: 'Origin' } : {};
 };
 const json = (req, data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', ...cors(req) } });
 const html = (body, status = 200, extra = {}) => new Response(body, { status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'no-referrer', ...extra } });
@@ -149,6 +149,47 @@ button{width:100%;min-height:50px;margin-top:14px;border:0;border-radius:999px;b
 <button type="submit">Войти</button>${error ? `<div class="err">${esc(error)}</div>` : ''}</form></body></html>`;
 }
 
+
+/* ---------- вход гостя по номеру и коду ---------- */
+const normPhone = (p) => { let d = String(p || '').replace(/\D/g, ''); if (d.length === 11 && d[0] === '8') d = '7' + d.slice(1); return /^77\d{9}$/.test(d) ? d : null; };
+async function sha(s) { return b64u(await crypto.subtle.digest('SHA-256', enc.encode(s))); }
+async function guestToken(env, phone) { const ts = String(Date.now()); return `${phone}.${ts}.${await sign(env, 'g:' + phone + ':' + ts)}`; }
+async function guestFromToken(env, req) {
+  const m = (req.headers.get('Authorization') || '').match(/^Bearer (\d{11})\.(\d+)\.([\w-]+)$/);
+  if (!m || Date.now() - Number(m[2]) > 90 * 864e5) return null;
+  return m[3] === await sign(env, 'g:' + m[1] + ':' + m[2]) ? m[1] : null;
+}
+async function sendCode(env, phone, code) {
+  if (!env.WAZZUP_API_KEY || !env.WAZZUP_CHANNEL_ID) return false;
+  const r = await fetch('https://api.wazzup24.com/v3/message', {
+    method: 'POST', headers: { Authorization: `Bearer ${env.WAZZUP_API_KEY}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ channelId: env.WAZZUP_CHANNEL_ID, chatType: 'whatsapp', chatId: phone, text: `Код для входа в Katana · Rucola · Max Cream: ${code}. Никому его не сообщайте.` }),
+  });
+  return r.ok;
+}
+/* ---------- iikoCloud: баланс гостя ---------- */
+const IIKO = 'https://api-ru.iiko.services';
+async function iikoToken(env) {
+  const c = await kvGet(env, 'iiko_token');
+  if (c) { const t = JSON.parse(c); if (Date.now() - t.at < 45 * 60e3) return t; }
+  const tok = (await (await fetch(IIKO + '/api/1/access_token', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ apiLogin: env.IIKO_API_LOGIN }) })).json()).token;
+  if (!tok) throw new Error('iiko auth');
+  const orgs = (await (await fetch(IIKO + '/api/1/organizations', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + tok }, body: '{}' })).json()).organizations || [];
+  const want = (env.IIKO_ORG_NAME || '').toLowerCase();
+  const org = orgs.find((o) => want && o.name.toLowerCase().includes(want)) || orgs.find((o) => !/чебурек/i.test(o.name)) || orgs[0];
+  const t = { token: tok, org: org && org.id, at: Date.now() };
+  await kvSet(env, 'iiko_token', JSON.stringify(t));
+  return t;
+}
+async function guestInfo(env, phone) {
+  const t = await iikoToken(env);
+  const r = await fetch(IIKO + '/api/1/loyalty/iiko/customer/info', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + t.token }, body: JSON.stringify({ organizationId: t.org, type: 'phone', phone: '+' + phone }) });
+  if (!r.ok) return null;
+  const c = await r.json();
+  const wallets = (c.walletBalances || []).map((w) => ({ name: w.name, balance: w.balance }));
+  return { name: [c.name, c.surname].filter(Boolean).join(' '), balance: wallets.reduce((a, w) => a + (Number(w.balance) || 0), 0), wallets, level: (c.categories || []).map((x) => x.name).join(', ') };
+}
+
 /* ---------- маршруты ---------- */
 export default {
   async fetch(req, env, ctx) {
@@ -169,6 +210,41 @@ export default {
       return json(req, { ok: true });
     }
 
+
+    if (p === '/api/otp/start' && req.method === 'POST') {
+      if (req.headers.get('Origin') !== APP_ORIGIN) return json(req, { error: 'forbidden' }, 403);
+      const b = await req.json().catch(() => ({}));
+      const phone = normPhone(b.phone);
+      if (!phone) return json(req, { error: 'Введите номер полностью: +7 7XX XXX XX XX' }, 400);
+      if (!env.WAZZUP_API_KEY || !env.IIKO_API_LOGIN) return json(req, { error: 'soon' }, 503);
+      const prev = await env.DB.prepare('SELECT sent_at FROM otps WHERE phone=?').bind(phone).first();
+      if (prev && Date.now() - prev.sent_at < 60e3) return json(req, { error: 'Код уже отправлен. Повторить можно через минуту.' }, 429);
+      const code = String(crypto.getRandomValues(new Uint32Array(1))[0] % 10000).padStart(4, '0');
+      await env.DB.prepare('INSERT OR REPLACE INTO otps (phone, code_hash, expires, attempts, sent_at) VALUES (?, ?, ?, 0, ?)').bind(phone, await sha(phone + ':' + code), Date.now() + 10 * 60e3, Date.now()).run();
+      if (!(await sendCode(env, phone, code))) return json(req, { error: 'Не удалось отправить код. Попробуйте позже.' }, 502);
+      return json(req, { ok: true });
+    }
+    if (p === '/api/otp/verify' && req.method === 'POST') {
+      if (req.headers.get('Origin') !== APP_ORIGIN) return json(req, { error: 'forbidden' }, 403);
+      const b = await req.json().catch(() => ({}));
+      const phone = normPhone(b.phone), code = String(b.code || '').replace(/\D/g, '');
+      const row = phone && await env.DB.prepare('SELECT * FROM otps WHERE phone=?').bind(phone).first();
+      if (!row || row.expires < Date.now() || row.attempts >= 5) return json(req, { error: 'Код устарел. Запросите новый.' }, 400);
+      if (row.code_hash !== await sha(phone + ':' + code)) { await env.DB.prepare('UPDATE otps SET attempts=attempts+1 WHERE phone=?').bind(phone).run(); return json(req, { error: 'Неверный код' }, 400); }
+      await env.DB.prepare('DELETE FROM otps WHERE phone=?').bind(phone).run();
+      return json(req, { token: await guestToken(env, phone) });
+    }
+    if (p === '/api/me') {
+      const phone = await guestFromToken(env, req);
+      if (!phone) return json(req, { error: 'auth' }, 401);
+      if (!env.IIKO_API_LOGIN) return json(req, { error: 'soon' }, 503);
+      try {
+        const g = await guestInfo(env, phone);
+        if (!g) return json(req, { phone, notFound: true });
+        await env.DB.prepare('INSERT OR REPLACE INTO guests (phone, name, balance, updated_at) VALUES (?, ?, ?, datetime(\'now\'))').bind(phone, g.name, g.balance).run();
+        return json(req, { phone, ...g });
+      } catch (e) { return json(req, { error: 'iiko' }, 502); }
+    }
     /* --- админка --- */
     if (p === '/' ) return redirect('/admin');
     if (p === '/admin/login' && req.method === 'POST') {
