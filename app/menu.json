@@ -1,0 +1,3174 @@
+{
+ "updated": "2026-12-11T07:20Z",
+ "source": "iikoServer",
+ "categories": [
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!! БАРАНИНА И ГОВЯДИНА",
+   "items": [
+    {
+     "name": "Канапе с говядиной",
+     "desc": "",
+     "price": 200,
+     "img": null
+    },
+    {
+     "name": "Канапе с казы",
+     "desc": "",
+     "price": 400,
+     "img": null
+    },
+    {
+     "name": "Канапе с курочкой",
+     "desc": "",
+     "price": 200,
+     "img": null
+    },
+    {
+     "name": "Охотничья колбаска1 шт",
+     "desc": "",
+     "price": 550,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!! БЛЮДА НА ГРИЛЕ",
+   "items": [
+    {
+     "name": "АКЦИЯ ТИБОН",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Тамагавк",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!! ДЕСЕРТЫ",
+   "items": [
+    {
+     "name": "Вафельная трубочка (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Молочная девочка (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Морковно-карамельный торт (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Наполеон (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Орешки со сгущенкой 10 шт (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Фисташковый рулет (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Чизкейк Сан Себастьян (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!! ДОБАВКИ",
+   "items": [
+    {
+     "name": "Вассаби доп",
+     "desc": "",
+     "price": 350,
+     "img": null
+    },
+    {
+     "name": "Имбирь маринованный доп",
+     "desc": "",
+     "price": 350,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!! Жареный рис",
+   "items": [
+    {
+     "name": "Риc Япония (новое).",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!! Закуски",
+   "items": [
+    {
+     "name": "Битые огурцы",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Салат кимчи",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Темпура из лосося (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!! К ПИВУ",
+   "items": [
+    {
+     "name": "Арахис соленый(новый)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Гарлики(новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Фисташки(новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!! ПИЦЦА",
+   "items": [
+    {
+     "name": "Тест пицца",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!! САЛАТЫ",
+   "items": [
+    {
+     "name": "Кавказкая нарезка",
+     "desc": "",
+     "price": 2990,
+     "img": null
+    },
+    {
+     "name": "Кавказская на фуршет",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!! СОУСА",
+   "items": [
+    {
+     "name": "Соус чимичури",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!! ШАШЛЫК",
+   "items": [
+    {
+     "name": "Шашлык советский сами",
+     "desc": "",
+     "price": 2690,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!!! МЕНЮ РЕСТОРАНА",
+   "items": [
+    {
+     "name": "БИЗНЕС ЛАНЧ",
+     "desc": "",
+     "price": 3490,
+     "img": null
+    },
+    {
+     "name": "ВЫНОС БИЗНЕС ЛАНЧ",
+     "desc": "",
+     "price": 3490,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!!! ОДНОРАЗОВАЯ ПОСУДА",
+   "items": [
+    {
+     "name": "Термопакет",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!!! СУШИ БАР",
+   "items": [
+    {
+     "name": "ГАСТРОУЖИН",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!!Дополнительные ингредиенты",
+   "items": [
+    {
+     "name": "Черри доп (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "!!СОУСЫ",
+   "items": [
+    {
+     "name": "Соус аджика (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Соус грибной (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Соус демиглас (новое)",
+     "desc": "",
+     "price": 320,
+     "img": null
+    },
+    {
+     "name": "Соус майонез (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Алкогольные коктейли",
+   "items": [
+    {
+     "name": "Berry Love",
+     "desc": "",
+     "price": 2200,
+     "img": null
+    },
+    {
+     "name": "Daiquiri",
+     "desc": "",
+     "price": 2200,
+     "img": null
+    },
+    {
+     "name": "Orgazm",
+     "desc": "",
+     "price": 2500,
+     "img": null
+    },
+    {
+     "name": "Red Bull-Vodka",
+     "desc": "",
+     "price": 2500,
+     "img": null
+    },
+    {
+     "name": "Tequila sunrise",
+     "desc": "",
+     "price": 2200,
+     "img": null
+    },
+    {
+     "name": "Апероль Шпритц",
+     "desc": "",
+     "price": 2500,
+     "img": null
+    },
+    {
+     "name": "Виски Сауэр",
+     "desc": "",
+     "price": 2200,
+     "img": null
+    },
+    {
+     "name": "Голубые Гавайи",
+     "desc": "",
+     "price": 2750,
+     "img": null
+    },
+    {
+     "name": "Джин Тоник Спешиал",
+     "desc": "",
+     "price": 2200,
+     "img": null
+    },
+    {
+     "name": "Леди Чаттерлей",
+     "desc": "",
+     "price": 2200,
+     "img": null
+    },
+    {
+     "name": "Лонг Айленд",
+     "desc": "",
+     "price": 3250,
+     "img": null
+    },
+    {
+     "name": "Май-Тай",
+     "desc": "",
+     "price": 2750,
+     "img": null
+    },
+    {
+     "name": "Мохито (арбуз, клубника) алк",
+     "desc": "",
+     "price": 2200,
+     "img": null
+    },
+    {
+     "name": "Мохито класс алк",
+     "desc": "",
+     "price": 2000,
+     "img": null
+    },
+    {
+     "name": "Мулатка",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Негрони",
+     "desc": "",
+     "price": 2200,
+     "img": null
+    },
+    {
+     "name": "Секс на пляже",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Эгермонстр",
+     "desc": "",
+     "price": 2550,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Белое вино бут",
+   "items": [
+    {
+     "name": "Baron de Lestac BORDEAUX (бел.п/слад)",
+     "desc": "",
+     "price": 18650,
+     "img": null
+    },
+    {
+     "name": "Curly Sheep Sauvignon (белое сухое)",
+     "desc": "",
+     "price": 18950,
+     "img": null
+    },
+    {
+     "name": "Domaine Sainte Cecile белое сухое",
+     "desc": "",
+     "price": 16950,
+     "img": null
+    },
+    {
+     "name": "Raoul Clerget CHARDONNAY (белое сухое)",
+     "desc": "",
+     "price": 12950,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Вафельный рожок",
+   "items": [
+    {
+     "name": "Большой рожок 2 шарика",
+     "desc": "",
+     "price": 580,
+     "img": null
+    },
+    {
+     "name": "Большой рожок 3 шарика",
+     "desc": "",
+     "price": 880,
+     "img": null
+    },
+    {
+     "name": "Большой рожок 4 шарика",
+     "desc": "",
+     "price": 1160,
+     "img": null
+    },
+    {
+     "name": "Средний рожок 1 шарик",
+     "desc": "",
+     "price": 400,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Вафли BORK",
+   "items": [
+    {
+     "name": "Вафли сладкие Bork",
+     "desc": "",
+     "price": 600,
+     "img": null
+    },
+    {
+     "name": "Вафли сладкие Bork в ракушке",
+     "desc": "",
+     "price": 1190,
+     "img": null
+    },
+    {
+     "name": "Вафли сладкие Bork в ракушке с фруктами",
+     "desc": "",
+     "price": 2150,
+     "img": null
+    },
+    {
+     "name": "Сгущенное молоко на вафли",
+     "desc": "",
+     "price": 350,
+     "img": null
+    },
+    {
+     "name": "Топинг фисташковый сироп",
+     "desc": "",
+     "price": 490,
+     "img": null
+    },
+    {
+     "name": "Шоколад Казах-й шт",
+     "desc": "",
+     "price": 1100,
+     "img": null
+    },
+    {
+     "name": "Шоколад Казахстанский мал",
+     "desc": "",
+     "price": 350,
+     "img": null
+    },
+    {
+     "name": "Шоколад подсыпка",
+     "desc": "",
+     "price": 450,
+     "img": null
+    },
+    {
+     "name": "Ягодный сироп на вафли",
+     "desc": "",
+     "price": 350,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Вермут",
+   "items": [
+    {
+     "name": "Мартини Бианко",
+     "desc": "",
+     "price": 1500,
+     "img": null
+    },
+    {
+     "name": "Мартини Россо",
+     "desc": "",
+     "price": 1500,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Виски",
+   "items": [
+    {
+     "name": "Chivas Regal 12",
+     "desc": "",
+     "price": 2690,
+     "img": null
+    },
+    {
+     "name": "Chivas Regal 18",
+     "desc": "",
+     "price": 1900,
+     "img": null
+    },
+    {
+     "name": "Jack Daniels",
+     "desc": "",
+     "price": 1600,
+     "img": null
+    },
+    {
+     "name": "Jameson",
+     "desc": "",
+     "price": 1600,
+     "img": null
+    },
+    {
+     "name": "Jameson Orange",
+     "desc": "",
+     "price": 27990,
+     "img": null
+    },
+    {
+     "name": "MACALAN (12) 50 мл",
+     "desc": "",
+     "price": 6990,
+     "img": null
+    },
+    {
+     "name": "MACALAN 12 бут",
+     "desc": "",
+     "price": 97850,
+     "img": null
+    },
+    {
+     "name": "Monkey Shoulder",
+     "desc": "",
+     "price": 3150,
+     "img": null
+    },
+    {
+     "name": "Виски William Lawson's FB",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Водка",
+   "items": [
+    {
+     "name": "Водка Absolut",
+     "desc": "",
+     "price": 1490,
+     "img": null
+    },
+    {
+     "name": "Водка Finlandia",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Водка Grey Goose",
+     "desc": "",
+     "price": 2290,
+     "img": null
+    },
+    {
+     "name": "Водка ORGANIC GREEN 0,48",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Водка Reyka",
+     "desc": "",
+     "price": 2290,
+     "img": null
+    },
+    {
+     "name": "Водка Samogray",
+     "desc": "",
+     "price": 1890,
+     "img": null
+    },
+    {
+     "name": "Водка Царская Серебро",
+     "desc": "",
+     "price": 900,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Глинтвейн",
+   "items": [
+    {
+     "name": "Глинтвейн белый",
+     "desc": "",
+     "price": 1590,
+     "img": null
+    },
+    {
+     "name": "Глинтвейн красный",
+     "desc": "",
+     "price": 1590,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Джин",
+   "items": [
+    {
+     "name": "Monkey",
+     "desc": "",
+     "price": 2990,
+     "img": null
+    },
+    {
+     "name": "Джин Бефитер",
+     "desc": "",
+     "price": 1690,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Добавки",
+   "items": [
+    {
+     "name": "Авокадо доп (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Апельсин добавка",
+     "desc": "",
+     "price": 200,
+     "img": null
+    },
+    {
+     "name": "Имбирь добавка",
+     "desc": "",
+     "price": 200,
+     "img": null
+    },
+    {
+     "name": "Карамель варенная",
+     "desc": "",
+     "price": 490,
+     "img": null
+    },
+    {
+     "name": "Лайм добавка",
+     "desc": "",
+     "price": 450,
+     "img": null
+    },
+    {
+     "name": "Лимон добавка",
+     "desc": "",
+     "price": 300,
+     "img": null
+    },
+    {
+     "name": "Лосось доп (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Масло сливочное доп (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Мед к чаю",
+     "desc": "",
+     "price": 300,
+     "img": null
+    },
+    {
+     "name": "Миндальное молоко 50 мл бар",
+     "desc": "",
+     "price": 250,
+     "img": null
+    },
+    {
+     "name": "Молоко  мл",
+     "desc": "",
+     "price": 200,
+     "img": null
+    },
+    {
+     "name": "Мята добавка",
+     "desc": "",
+     "price": 150,
+     "img": null
+    },
+    {
+     "name": "Оливки маслины  доп (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Пармезан доп (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Сгущенное молоко доп",
+     "desc": "",
+     "price": 350,
+     "img": null
+    },
+    {
+     "name": "Сироп на выбор",
+     "desc": "",
+     "price": 200,
+     "img": null
+    },
+    {
+     "name": "Шарик морож",
+     "desc": "",
+     "price": 400,
+     "img": null
+    },
+    {
+     "name": "Ягодный джем",
+     "desc": "",
+     "price": 200,
+     "img": null
+    },
+    {
+     "name": "Яйцо доп (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Домашнее вино",
+   "items": [
+    {
+     "name": "Вино Chardonnay 1л",
+     "desc": "",
+     "price": 3990,
+     "img": null
+    },
+    {
+     "name": "Вино Chardonnay бокал",
+     "desc": "",
+     "price": 1190,
+     "img": null
+    },
+    {
+     "name": "Вино бел сух Pinot grigio 1 л",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Вино бел сух Pinot grigio бокал",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Вино красное сухое Бардо 1 л",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Вино красное сухое Бардо бокал",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Красное гранатовое полусладкое 1 л",
+     "desc": "",
+     "price": 6290,
+     "img": null
+    },
+    {
+     "name": "Красное гранатовое полусладкое бокал",
+     "desc": "",
+     "price": 1490,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Закуска к пиву",
+   "items": [
+    {
+     "name": "Арахис сол  порц",
+     "desc": "",
+     "price": 700,
+     "img": null
+    },
+    {
+     "name": "Фисташки",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Игристые вина",
+   "items": [
+    {
+     "name": "ASTI Мартини",
+     "desc": "",
+     "price": 17950,
+     "img": null
+    },
+    {
+     "name": "Moet & Chandon BRUT Imperial",
+     "desc": "",
+     "price": 95000,
+     "img": null
+    },
+    {
+     "name": "Игристое Lambrusco Blanco",
+     "desc": "",
+     "price": 7900,
+     "img": null
+    },
+    {
+     "name": "Игристое Lambrusco Mirabella Rosati",
+     "desc": "",
+     "price": 7900,
+     "img": null
+    },
+    {
+     "name": "Руджери",
+     "desc": "",
+     "price": 22000,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Ифтар",
+   "items": [
+    {
+     "name": "МЕНЮ ИФТАР",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Коктейли безалк",
+   "items": [
+    {
+     "name": "Мохито арбуз безалк",
+     "desc": "",
+     "price": 1100,
+     "img": null
+    },
+    {
+     "name": "Мохито класс безалког",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Мохито клубника  безалк",
+     "desc": "",
+     "price": 1100,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Коньяк товар",
+   "items": [
+    {
+     "name": "Hennessy V.S",
+     "desc": "",
+     "price": 3490,
+     "img": null
+    },
+    {
+     "name": "Hennessy V.S.O.P",
+     "desc": "",
+     "price": 4500,
+     "img": null
+    },
+    {
+     "name": "Hennessy X.O",
+     "desc": "",
+     "price": 250000,
+     "img": null
+    },
+    {
+     "name": "MARTELL V.S.",
+     "desc": "",
+     "price": 3490,
+     "img": null
+    },
+    {
+     "name": "Арарат 3 года",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Арарат Ахтамар 10лет",
+     "desc": "",
+     "price": 2290,
+     "img": null
+    },
+    {
+     "name": "Казахстан 3* (Бахус)",
+     "desc": "",
+     "price": 590,
+     "img": null
+    },
+    {
+     "name": "Казахстан 5* (Бахус)",
+     "desc": "",
+     "price": 890,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Кофе Классика",
+   "items": [
+    {
+     "name": "Американо горячий",
+     "desc": "",
+     "price": 700,
+     "img": null
+    },
+    {
+     "name": "Капучино горячий",
+     "desc": "",
+     "price": 790,
+     "img": null
+    },
+    {
+     "name": "Капучино горячий на основе миндального молока",
+     "desc": "",
+     "price": 1600,
+     "img": null
+    },
+    {
+     "name": "Капучино двойной горячий",
+     "desc": "",
+     "price": 1600,
+     "img": null
+    },
+    {
+     "name": "Латте Пломбир",
+     "desc": "",
+     "price": 1100,
+     "img": null
+    },
+    {
+     "name": "Латте горячий",
+     "desc": "",
+     "price": 1150,
+     "img": null
+    },
+    {
+     "name": "Латте горячий на основе миндального молока",
+     "desc": "",
+     "price": 1600,
+     "img": null
+    },
+    {
+     "name": "Флэт Уайт",
+     "desc": "",
+     "price": 790,
+     "img": null
+    },
+    {
+     "name": "Эспрессо",
+     "desc": "",
+     "price": 500,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Красное вино бут",
+   "items": [
+    {
+     "name": "Le Grand NOIR (крас.п/слад)",
+     "desc": "",
+     "price": 18650,
+     "img": null
+    },
+    {
+     "name": "Вино Chianti Villa Cardini кр",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Вино Merlot Gruse кр сух",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Вино Pinot Noir Bourgogne кр",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Ликер товар",
+   "items": [
+    {
+     "name": "Ликер Jagermeiste",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Ликер Апероль",
+     "desc": "",
+     "price": 1690,
+     "img": null
+    },
+    {
+     "name": "Ликер Бейлис",
+     "desc": "",
+     "price": 1690,
+     "img": null
+    },
+    {
+     "name": "Ликер Куантро",
+     "desc": "",
+     "price": 1690,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Лимонад 0,5",
+   "items": [
+    {
+     "name": "0.5 л Лимонад Апельсин -Манго",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "0.5 л Лимонад Малина-Маракуйя",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "0.5 л Лимонад Манго-Маракуйя",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "0.5 л Лимонад Персик- Маракуйя",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "0.5 л Тропический лимонад",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "0.5л Матча - физз",
+     "desc": "",
+     "price": 1100,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Лимонад 1,0 л",
+   "items": [
+    {
+     "name": "1л Лимонад Black Star",
+     "desc": "",
+     "price": 1490,
+     "img": null
+    },
+    {
+     "name": "1л Лимонад Апельсин -Манго",
+     "desc": "",
+     "price": 1800,
+     "img": null
+    },
+    {
+     "name": "1л Лимонад Гранатовый",
+     "desc": "",
+     "price": 1490,
+     "img": null
+    },
+    {
+     "name": "1л Лимонад Киви-Яблоко",
+     "desc": "",
+     "price": 1490,
+     "img": null
+    },
+    {
+     "name": "1л Лимонад Малина-Маракуйя",
+     "desc": "",
+     "price": 1800,
+     "img": null
+    },
+    {
+     "name": "1л Лимонад Манго-Маракуйя",
+     "desc": "",
+     "price": 1800,
+     "img": null
+    },
+    {
+     "name": "1л Лимонад Мохито",
+     "desc": "",
+     "price": 2990,
+     "img": null
+    },
+    {
+     "name": "1л Лимонад Персик- Маракуйя",
+     "desc": "",
+     "price": 1800,
+     "img": null
+    },
+    {
+     "name": "1л Тропический лимонад",
+     "desc": "",
+     "price": 1800,
+     "img": null
+    },
+    {
+     "name": "Лимонад классический",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Лимонад 1л без льда",
+   "items": [
+    {
+     "name": "Без льда Лимонад Апельсин-Манго",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Без льда Лимонад Персик - Маракуйя",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Без льда Тропический лимонад",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "МЕНЮ БАР",
+   "items": [
+    {
+     "name": "Мороженое на вес",
+     "desc": "",
+     "price": 4300,
+     "img": null
+    },
+    {
+     "name": "Средний рожок 1 шарик",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Молочные коктейли",
+   "items": [
+    {
+     "name": "Молочный коктейль в ассорт",
+     "desc": "",
+     "price": 990,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Мороженое в бумаж креманке",
+   "items": [
+    {
+     "name": "Креманка большая 3 шарика ВЫНОС",
+     "desc": "",
+     "price": 950,
+     "img": null
+    },
+    {
+     "name": "Креманка большая 4 шарика ВЫНОС",
+     "desc": "",
+     "price": 1250,
+     "img": null
+    },
+    {
+     "name": "Креманка мал 1 шарик ВЫНОС",
+     "desc": "",
+     "price": 400,
+     "img": null
+    },
+    {
+     "name": "Креманка мал 2 шарика ВЫНОС",
+     "desc": "",
+     "price": 580,
+     "img": null
+    },
+    {
+     "name": "Мороженое в ракушке  с нутеллой ВЫНОС",
+     "desc": "",
+     "price": 3450,
+     "img": null
+    },
+    {
+     "name": "Мороженое в ракушке с фигуркой ВЫНОС",
+     "desc": "",
+     "price": 2450,
+     "img": null
+    },
+    {
+     "name": "Мороженое с фигуркой ВЫНОС",
+     "desc": "",
+     "price": 1850,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Мороженое товар",
+   "items": [
+    {
+     "name": "Вафельная открытка",
+     "desc": "",
+     "price": 300,
+     "img": null
+    },
+    {
+     "name": "Мороженое в мини креманке 1 шарик",
+     "desc": "",
+     "price": 400,
+     "img": null
+    },
+    {
+     "name": "Мороженое в мини креманке 2 шарик",
+     "desc": "",
+     "price": 580,
+     "img": null
+    },
+    {
+     "name": "Мороженое в мини креманке 3 шарика",
+     "desc": "",
+     "price": 880,
+     "img": null
+    },
+    {
+     "name": "Мороженое в мини креманке 4 шарика",
+     "desc": "",
+     "price": 1160,
+     "img": null
+    },
+    {
+     "name": "Мороженое в ракушке  с нутеллой",
+     "desc": "",
+     "price": 2780,
+     "img": null
+    },
+    {
+     "name": "Мороженое в ракушке с фигуркой",
+     "desc": "",
+     "price": 1880,
+     "img": null
+    },
+    {
+     "name": "Мороженое с фигуркой",
+     "desc": "",
+     "price": 1480,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Напитки прохлад",
+   "items": [
+    {
+     "name": "Red Bull энергет напит",
+     "desc": "",
+     "price": 800,
+     "img": null
+    },
+    {
+     "name": "Боржоми 0.33 мл",
+     "desc": "",
+     "price": 800,
+     "img": null
+    },
+    {
+     "name": "Кока-Кола 1л",
+     "desc": "",
+     "price": 1100,
+     "img": null
+    },
+    {
+     "name": "Кола стекло 0.250",
+     "desc": "",
+     "price": 600,
+     "img": null
+    },
+    {
+     "name": "Кола стекло без сахара 0.250",
+     "desc": "",
+     "price": 500,
+     "img": null
+    },
+    {
+     "name": "Компот графин 1 л",
+     "desc": "",
+     "price": 990,
+     "img": null
+    },
+    {
+     "name": "Морс смородиновый графин 1 л",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Сок в ассорти натуральный 1л",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "Сок с трубочкой в ассорти 0.2 л Пико",
+     "desc": "",
+     "price": 590,
+     "img": null
+    },
+    {
+     "name": "Тассай 1л Б/Г",
+     "desc": "",
+     "price": 600,
+     "img": null
+    },
+    {
+     "name": "Тассай стекло 0.25 л",
+     "desc": "",
+     "price": 500,
+     "img": null
+    },
+    {
+     "name": "Холодный чай Малина-Базилик",
+     "desc": "",
+     "price": 750,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Не кофе",
+   "items": [
+    {
+     "name": "Горячий шоколад",
+     "desc": "",
+     "price": 690,
+     "img": null
+    },
+    {
+     "name": "Какао с маршмелоу",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Латте Голубая Матча",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Латте Зеленая Матча",
+     "desc": "Все ингридиенты взбить в питчере и перелить в бокал для какао.Сверху выложить зефир и поджечь горелкой до золотистости.",
+     "price": 900,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Пиво",
+   "items": [
+    {
+     "name": "Miller 0.33 л",
+     "desc": "",
+     "price": 960,
+     "img": null
+    },
+    {
+     "name": "Tsing Tao 0.6",
+     "desc": "",
+     "price": 2190,
+     "img": null
+    },
+    {
+     "name": "Пиво CORONA Extra 0.3",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Пиво Rucola 0.3 л разлив",
+     "desc": "",
+     "price": 490,
+     "img": null
+    },
+    {
+     "name": "Пиво Rucola 0.5 л разлив",
+     "desc": "",
+     "price": 780,
+     "img": null
+    },
+    {
+     "name": "Пиво Бавария 0.3 л  разлив",
+     "desc": "",
+     "price": 690,
+     "img": null
+    },
+    {
+     "name": "Пиво Бавария 0.5 л  разлив",
+     "desc": "",
+     "price": 1080,
+     "img": null
+    },
+    {
+     "name": "Эфес бут",
+     "desc": "",
+     "price": 790,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Раф",
+   "items": [
+    {
+     "name": "Раф Ваниль",
+     "desc": "",
+     "price": 1200,
+     "img": null
+    },
+    {
+     "name": "Раф Лаванда",
+     "desc": "",
+     "price": 1200,
+     "img": null
+    },
+    {
+     "name": "Раф Цитрус",
+     "desc": "",
+     "price": 1200,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Ром",
+   "items": [
+    {
+     "name": "Ром Bacardi Black",
+     "desc": "",
+     "price": 1550,
+     "img": null
+    },
+    {
+     "name": "Ром Bacardi Blanco",
+     "desc": "",
+     "price": 1190,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "СЭТЫ и ТОРТЫ",
+   "items": [
+    {
+     "name": "Бенто торт больш",
+     "desc": "",
+     "price": 2500,
+     "img": null
+    },
+    {
+     "name": "Бенто торт мал",
+     "desc": "",
+     "price": 2000,
+     "img": null
+    },
+    {
+     "name": "Бенто торт сред",
+     "desc": "",
+     "price": 2000,
+     "img": null
+    },
+    {
+     "name": "Морож креманка вкус в ассортим",
+     "desc": "",
+     "price": 750,
+     "img": null
+    },
+    {
+     "name": "Сэт Bar",
+     "desc": "",
+     "price": 2950,
+     "img": null
+    },
+    {
+     "name": "Сэт Pick",
+     "desc": "",
+     "price": 2950,
+     "img": null
+    },
+    {
+     "name": "Сэт Мини микс(морож,сорбет)",
+     "desc": "",
+     "price": 2200,
+     "img": null
+    },
+    {
+     "name": "Сэт Станд микс",
+     "desc": "",
+     "price": 2950,
+     "img": null
+    },
+    {
+     "name": "Сэт ассорти пальчики (6мшт)",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "Сэт премиум  Pick",
+     "desc": "",
+     "price": 4950,
+     "img": null
+    },
+    {
+     "name": "Сэт премиум мини",
+     "desc": "",
+     "price": 3850,
+     "img": null
+    },
+    {
+     "name": "Сэт премиум пальчики",
+     "desc": "",
+     "price": 1790,
+     "img": null
+    },
+    {
+     "name": "Сэт премиум стандарт",
+     "desc": "",
+     "price": 4950,
+     "img": null
+    },
+    {
+     "name": "Торт джелато",
+     "desc": "",
+     "price": 4300,
+     "img": null
+    },
+    {
+     "name": "Эскимо Макси",
+     "desc": "",
+     "price": 750,
+     "img": null
+    },
+    {
+     "name": "Эскимо Мини",
+     "desc": "",
+     "price": 450,
+     "img": null
+    },
+    {
+     "name": "Эскимо вкус в ассорт",
+     "desc": "",
+     "price": 550,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Смузи",
+   "items": [
+    {
+     "name": "Авокадо/Шпинат/Банан смузи",
+     "desc": "",
+     "price": 1300,
+     "img": null
+    },
+    {
+     "name": "Киви/Банан смузи",
+     "desc": "",
+     "price": 1300,
+     "img": null
+    },
+    {
+     "name": "Клубника/Апельсин/черника смузи",
+     "desc": "",
+     "price": 1300,
+     "img": null
+    },
+    {
+     "name": "Клубника/Банан смузи",
+     "desc": "",
+     "price": 1300,
+     "img": null
+    },
+    {
+     "name": "Облепиха, банан, апельсин смузи",
+     "desc": "",
+     "price": 1300,
+     "img": null
+    },
+    {
+     "name": "Яблоко/Киви/Банан смузи",
+     "desc": "",
+     "price": 1300,
+     "img": null
+    },
+    {
+     "name": "Яблоко/Шпинат/Сельдерей смузи",
+     "desc": "",
+     "price": 1300,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Собери свою вкусняшку",
+   "items": [
+    {
+     "name": "Мороженое пальчик на вафлю 2 шт",
+     "desc": "",
+     "price": 500,
+     "img": null
+    },
+    {
+     "name": "Нутелла мини",
+     "desc": "",
+     "price": 1800,
+     "img": null
+    },
+    {
+     "name": "Паста нутелла (шприц)",
+     "desc": "",
+     "price": 550,
+     "img": null
+    },
+    {
+     "name": "Фигурка из морож на вафельки",
+     "desc": "",
+     "price": 550,
+     "img": null
+    },
+    {
+     "name": "Фруктовый микс для десертов",
+     "desc": "",
+     "price": 600,
+     "img": null
+    },
+    {
+     "name": "Шарик морож на вафли",
+     "desc": "",
+     "price": 400,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "ТОНИК",
+   "items": [
+    {
+     "name": "Тоник Швепс",
+     "desc": "",
+     "price": 890,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Текила",
+   "items": [
+    {
+     "name": "Olmeca Blanco",
+     "desc": "",
+     "price": 1190,
+     "img": null
+    },
+    {
+     "name": "Olmeca Gold",
+     "desc": "",
+     "price": 1650,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Фреши",
+   "items": [
+    {
+     "name": "Фреш Detox",
+     "desc": "",
+     "price": 1950,
+     "img": null
+    },
+    {
+     "name": "Фреш Апельсиновый",
+     "desc": "",
+     "price": 1950,
+     "img": null
+    },
+    {
+     "name": "Фреш Яблоко-Морковь",
+     "desc": "",
+     "price": 1590,
+     "img": null
+    },
+    {
+     "name": "Фреш Яблочный",
+     "desc": "",
+     "price": 1590,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Холодный кофе",
+   "items": [
+    {
+     "name": "Капучино холодный",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Латте холодный",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Фрапучино",
+     "desc": "",
+     "price": 1190,
+     "img": null
+    },
+    {
+     "name": "Холодный Американо",
+     "desc": "",
+     "price": 800,
+     "img": null
+    },
+    {
+     "name": "Холодный Американо со смородиной",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Эспрессо тоник",
+     "desc": "",
+     "price": 1300,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "ЧАЙ 0.5",
+   "items": [
+    {
+     "name": "Золотая Груша 0,5",
+     "desc": "",
+     "price": 850,
+     "img": null
+    },
+    {
+     "name": "Имбирный 0,5",
+     "desc": "",
+     "price": 850,
+     "img": null
+    },
+    {
+     "name": "Малина Имбрирь 0,5",
+     "desc": "",
+     "price": 850,
+     "img": null
+    },
+    {
+     "name": "Мараканский 0,5",
+     "desc": "",
+     "price": 850,
+     "img": null
+    },
+    {
+     "name": "Маракуйя Облепиховый 0,5",
+     "desc": "",
+     "price": 850,
+     "img": null
+    },
+    {
+     "name": "Облепиховый 0,5",
+     "desc": "",
+     "price": 850,
+     "img": null
+    },
+    {
+     "name": "Смородина - Базилик 0,5",
+     "desc": "",
+     "price": 850,
+     "img": null
+    },
+    {
+     "name": "Ягодный 0,5",
+     "desc": "",
+     "price": 850,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "!!!! МЕНЮ РЕСТОРАН",
+   "name": "Чай",
+   "items": [
+    {
+     "name": "Чай Золотая Груша",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Чай Имбирный",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Чай Малина - Имбирь",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Чай Марроканский",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Чай Облепиховый",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Чай Смородина - Базилик",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Чай Ташкентский",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Чай Эрл Грей (с бергамотом)",
+     "desc": "",
+     "price": 990,
+     "img": null
+    },
+    {
+     "name": "Чай Ягодный",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Чай Яркий",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Чай зеленый листовой",
+     "desc": "",
+     "price": 990,
+     "img": null
+    },
+    {
+     "name": "Чай с Жасмином зеленый листовой",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    },
+    {
+     "name": "Чай черный листовой",
+     "desc": "",
+     "price": 990,
+     "img": null
+    },
+    {
+     "name": "Чашка чая",
+     "desc": "",
+     "price": 250,
+     "img": null
+    },
+    {
+     "name": "Чашка чая с лимоном",
+     "desc": "",
+     "price": 350,
+     "img": null
+    },
+    {
+     "name": "Чашка чая с молоком",
+     "desc": "",
+     "price": 350,
+     "img": null
+    },
+    {
+     "name": "чай с молоком чайник",
+     "desc": "",
+     "price": 1290,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "Десерты",
+   "name": "Десерты",
+   "items": [
+    {
+     "name": "Вафли трубочка",
+     "desc": "",
+     "price": 290,
+     "img": null
+    },
+    {
+     "name": "Клубника 1 шт доп",
+     "desc": "",
+     "price": 190,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "Десерты",
+   "name": "КАРАМ МОРК КГ",
+   "items": [
+    {
+     "name": "Карамельно-морковный КГ",
+     "desc": "",
+     "price": 5990,
+     "img": null
+    },
+    {
+     "name": "ОФОРМЛ КАРАМ МОРК",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "Десерты",
+   "name": "КИЕВСКИЙ КГ",
+   "items": [
+    {
+     "name": "ОФОМЛ КИЕВСКИЙ КГ",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Торт киевский КГ",
+     "desc": "",
+     "price": 7990,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "Десерты",
+   "name": "МЕДОВЫЙ КЛАССИЧ",
+   "items": [
+    {
+     "name": "ОФОРМЛ МЕДОВО КЛАССИЧ КГ",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Торт медовик классический КГ",
+     "desc": "",
+     "price": 6990,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "Десерты",
+   "name": "МОЛОЧ ДЕВОЧКА КГ",
+   "items": [
+    {
+     "name": "ОФОРМ МОЛОЧН ДЕВОЧКИ",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "Десерты",
+   "name": "ЧИЗКЕЙК САН СЕБ КГ",
+   "items": [
+    {
+     "name": "ОФОРМЛ ЧИЗКЕЙК САН СЕБ КГ",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "Доставка",
+   "name": "Доставка",
+   "items": [
+    {
+     "name": "Доставка 1100",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Доставка 1200",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "Доставка 1500",
+     "desc": "",
+     "price": 1300,
+     "img": null
+    },
+    {
+     "name": "Пеший курьер 700",
+     "desc": "",
+     "price": 500,
+     "img": null
+    },
+    {
+     "name": "доставка 700",
+     "desc": "",
+     "price": 500,
+     "img": null
+    },
+    {
+     "name": "доставка 900",
+     "desc": "",
+     "price": 700,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "Однораз посуда на продажу",
+   "name": "Однораз посуда на продажу",
+   "items": [
+    {
+     "name": "Боксы ДЛЯ ШАШЛЫКА",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Боксы ДЛЯ ШАШЛЫКА СРЕДНИЙ",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Боксы алюм. большие",
+     "desc": "",
+     "price": 150,
+     "img": null
+    },
+    {
+     "name": "Боксы алюм. средние",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Боксы касса",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Боксы кухня",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Боксы суши бар",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Бутылка 0.5 л",
+     "desc": "",
+     "price": 80,
+     "img": null
+    },
+    {
+     "name": "Бутылка 1 л",
+     "desc": "",
+     "price": 120,
+     "img": null
+    },
+    {
+     "name": "Коробка для десертов бренд порционная 18*14*12,5",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Креманка бум большая",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Креманка бум мал",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Набор о/р приборов",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Пицца коробка",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Рожок ваф больш",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Рожок ваф ср",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Стакан для кофе",
+     "desc": "",
+     "price": 90,
+     "img": null
+    },
+    {
+     "name": "Стакан кокт больш",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Стакан купольный",
+     "desc": "",
+     "price": 100,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ПОДАРОЧНЫЕ СЕРТИФИКАТЫ",
+   "name": "ПОДАРОЧНЫЕ СЕРТИФИКАТЫ",
+   "items": [
+    {
+     "name": "Сертификат 10000",
+     "desc": "",
+     "price": 10000,
+     "img": null
+    },
+    {
+     "name": "Сертификат 15000",
+     "desc": "",
+     "price": 15000,
+     "img": null
+    },
+    {
+     "name": "Сертификат 5000",
+     "desc": "",
+     "price": 5000,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "Прочее к десертам",
+   "name": "Прочее к десертам",
+   "items": [
+    {
+     "name": "Коробка для конд.изделии",
+     "desc": "",
+     "price": 990,
+     "img": null
+    },
+    {
+     "name": "Коробка золото круглое",
+     "desc": "",
+     "price": 2390,
+     "img": null
+    },
+    {
+     "name": "Коробка под капкейк",
+     "desc": "",
+     "price": 290,
+     "img": null
+    },
+    {
+     "name": "Коробка под приянники",
+     "desc": "",
+     "price": 190,
+     "img": null
+    },
+    {
+     "name": "Свечи 1шт",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Свечи Золото/Серебро  ПАЧКА",
+     "desc": "",
+     "price": 290,
+     "img": null
+    },
+    {
+     "name": "Фейрверк 1 минута",
+     "desc": "",
+     "price": 290,
+     "img": null
+    },
+    {
+     "name": "Цифры свечи золото",
+     "desc": "",
+     "price": 190,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ТОВАР",
+   "name": "!!! ОДНОРАЗОВАЯ ПОСУДА товар",
+   "items": [
+    {
+     "name": "Алюм. бокс большой (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Алюм. бокс средний (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Бокс под второе 1л (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Бокс под первое супница (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Десертные боксы маленькие (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Десертные коробки (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Коробка для пиццы(новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Пергамен 42*30 (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Стакан под паннакоту (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Суши коробки (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Суши палочки (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Трубочки широкие (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "пергамент 30*30 (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "Тест печать принтеров",
+   "name": "Тест печать принтеров",
+   "items": [
+    {
+     "name": "Бар",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Гор цех",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Пицерия",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Суши бар",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Хол цех",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "чебуречная",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "БАНКЕТ ЧЕБУРЯТА",
+   "items": [
+    {
+     "name": "Банкет Чебурята с джусаем 15шт (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Банкет Чебурята с курицей 15шт (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Банкет Чебурята с мясом 15 шт (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Банкет Чебурята с сыром 15 шт (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "Бакалея Европа",
+   "items": [
+    {
+     "name": "Бургер Конфеты",
+     "desc": "",
+     "price": 300,
+     "img": null
+    },
+    {
+     "name": "Вата",
+     "desc": "",
+     "price": 400,
+     "img": null
+    },
+    {
+     "name": "Глаза конфеты",
+     "desc": "",
+     "price": 600,
+     "img": null
+    },
+    {
+     "name": "КОЛА ФАНТА  жесть 450мл (новое)",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Каприсан сок",
+     "desc": "",
+     "price": 600,
+     "img": null
+    },
+    {
+     "name": "Мармеад",
+     "desc": "",
+     "price": 300,
+     "img": null
+    },
+    {
+     "name": "Напитки Европа",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "Спаркс",
+     "desc": "",
+     "price": 400,
+     "img": null
+    },
+    {
+     "name": "Фанта Америка+ Пеппер",
+     "desc": "",
+     "price": 1500,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "ГОРЯЧИЕ НАПИТКИ ЧЕБУРЕЧНАЯ",
+   "items": [
+    {
+     "name": "Стаканчик",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Чашка зеленого чая",
+     "desc": "",
+     "price": 250,
+     "img": null
+    },
+    {
+     "name": "Чашка чая",
+     "desc": "",
+     "price": 250,
+     "img": null
+    },
+    {
+     "name": "Чашка чая с лимоном",
+     "desc": "",
+     "price": 350,
+     "img": null
+    },
+    {
+     "name": "Чашка чая с молоком",
+     "desc": "",
+     "price": 350,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "ДЕСЕРТЫ ЧЕБУРЕЧНАЯ",
+   "items": [
+    {
+     "name": "Вафли трубочка Чебуречная",
+     "desc": "",
+     "price": 290,
+     "img": null
+    },
+    {
+     "name": "Кукис Чебур",
+     "desc": "",
+     "price": 450,
+     "img": null
+    },
+    {
+     "name": "Орешки с варен сгущенкой Чебуречная",
+     "desc": "",
+     "price": 690,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "ДОБАВКИ",
+   "items": [
+    {
+     "name": "Молоко..",
+     "desc": "",
+     "price": 100,
+     "img": null
+    },
+    {
+     "name": "Сироп на выбор",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "ЗАМОРОЗКА ЧЕБУРЕЧ",
+   "items": [
+    {
+     "name": "Манты 10 шт замороз",
+     "desc": "",
+     "price": 2500,
+     "img": null
+    },
+    {
+     "name": "НЮ заморозка",
+     "desc": "",
+     "price": 4500,
+     "img": null
+    },
+    {
+     "name": "Рибай Премиум заморозка",
+     "desc": "",
+     "price": 5900,
+     "img": null
+    },
+    {
+     "name": "Самса 5 шт замороз",
+     "desc": "",
+     "price": 1700,
+     "img": null
+    },
+    {
+     "name": "Сырники 3 шт заморозка",
+     "desc": "",
+     "price": 950,
+     "img": null
+    },
+    {
+     "name": "Тибон Премиум заморозка",
+     "desc": "",
+     "price": 5100,
+     "img": null
+    },
+    {
+     "name": "Тибон Фермер заморозка",
+     "desc": "",
+     "price": 3700,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "КОФЕ ЧЕБУРЕЧНАЯ",
+   "items": [
+    {
+     "name": "Choc с мол L 1500",
+     "desc": "",
+     "price": 1500,
+     "img": null
+    },
+    {
+     "name": "Choc с мол M 1200",
+     "desc": "",
+     "price": 1200,
+     "img": null
+    },
+    {
+     "name": "Choc с мол S 1000",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "Айс Латте М 1200",
+     "desc": "",
+     "price": 1200,
+     "img": null
+    },
+    {
+     "name": "Капучино L 1500",
+     "desc": "",
+     "price": 1500,
+     "img": null
+    },
+    {
+     "name": "Капучино M 1200",
+     "desc": "",
+     "price": 1200,
+     "img": null
+    },
+    {
+     "name": "Капучино S 1000",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "Кофе Американо L 1000",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "Кофе Американо M 900",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Кофе Американо S 800",
+     "desc": "",
+     "price": 800,
+     "img": null
+    },
+    {
+     "name": "Кофе Американо с/м L 1200",
+     "desc": "",
+     "price": 1200,
+     "img": null
+    },
+    {
+     "name": "Кофе Американо с/м M 1100",
+     "desc": "",
+     "price": 1100,
+     "img": null
+    },
+    {
+     "name": "Кофе Американо с/м S 900",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Кофе Эспрессо",
+     "desc": "",
+     "price": 750,
+     "img": null
+    },
+    {
+     "name": "Латте Макиато L 1500",
+     "desc": "",
+     "price": 1500,
+     "img": null
+    },
+    {
+     "name": "Латте Макиато S 1000",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "Латте Макиато М 1200",
+     "desc": "",
+     "price": 1200,
+     "img": null
+    },
+    {
+     "name": "Ледяной Choc с молоком M",
+     "desc": "",
+     "price": 1200,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "МОРОЖЕНОЕ",
+   "items": [
+    {
+     "name": "Бенто мал",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Бенто сред",
+     "desc": "",
+     "price": 2000,
+     "img": null
+    },
+    {
+     "name": "Мороженое 500 гр крафт",
+     "desc": "",
+     "price": 1600,
+     "img": null
+    },
+    {
+     "name": "Сэт Pick чеб",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Сэт Мини микс",
+     "desc": "",
+     "price": 2200,
+     "img": null
+    },
+    {
+     "name": "Сэт Станд микс чеб",
+     "desc": "",
+     "price": 2950,
+     "img": null
+    },
+    {
+     "name": "Сэт ассорти пальчик (6мшт)",
+     "desc": "",
+     "price": 1000,
+     "img": null
+    },
+    {
+     "name": "Сэт премиум  Pick чеб",
+     "desc": "",
+     "price": 4950,
+     "img": null
+    },
+    {
+     "name": "Сэт премиум мини чеб",
+     "desc": "",
+     "price": 3850,
+     "img": null
+    },
+    {
+     "name": "Сэт премиум пальчики чеб",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Сэт премиум стандарт чеб",
+     "desc": "",
+     "price": 4950,
+     "img": null
+    },
+    {
+     "name": "Торт джелато чеб",
+     "desc": "",
+     "price": 4300,
+     "img": null
+    },
+    {
+     "name": "Эскимо вкус в ассорт чеб",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "НАПИТКИ ЧЕБУРЕЧНАЯ",
+   "items": [
+    {
+     "name": "Вода 0,5л  Чебуречная",
+     "desc": "",
+     "price": 280,
+     "img": null
+    },
+    {
+     "name": "Вода 0,5л с лимоном Чебуречная",
+     "desc": "",
+     "price": 280,
+     "img": null
+    },
+    {
+     "name": "Кола 1л чебуречная",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Компот 0,5л Чебуречная",
+     "desc": "",
+     "price": 450,
+     "img": null
+    },
+    {
+     "name": "ЛЕД",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Морс 0,5л Чебуречная",
+     "desc": "",
+     "price": 650,
+     "img": null
+    },
+    {
+     "name": "Фьюс чебур",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "РЕСТОРАН ЧЕБУРЕКИ",
+   "items": [
+    {
+     "name": "ЧЕБУРЯТА с курицей ресторан",
+     "desc": "",
+     "price": 850,
+     "img": null
+    },
+    {
+     "name": "ЧЕБУРЯТА с мясом ресторан",
+     "desc": "",
+     "price": 850,
+     "img": null
+    },
+    {
+     "name": "Чебурек с бананом ресторан",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Чебурек с курицей ресторан",
+     "desc": "",
+     "price": 600,
+     "img": null
+    },
+    {
+     "name": "Чебурек с мясом ресторан",
+     "desc": "",
+     "price": 600,
+     "img": null
+    },
+    {
+     "name": "Чебурек с сыром ресторан",
+     "desc": "",
+     "price": 800,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "СЭТЫ",
+   "items": [
+    {
+     "name": "Быстрый перекус",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Мега сэт",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Сырное комбо",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "Сэт раздели с другом",
+     "desc": "",
+     "price": 0,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "Соусы",
+   "items": [
+    {
+     "name": "Соус Дзадзики",
+     "desc": "",
+     "price": 250,
+     "img": null
+    },
+    {
+     "name": "Томатный соус",
+     "desc": "",
+     "price": 250,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ЧЕБУРЕЧКА МЕНЮ!!!",
+   "name": "ЧЕБУРЕКИ  Чебуречная",
+   "items": [
+    {
+     "name": "Самса 1 шт",
+     "desc": "",
+     "price": 0,
+     "img": null
+    },
+    {
+     "name": "ЧЕБУРЯТА с курицей",
+     "desc": "",
+     "price": 850,
+     "img": null
+    },
+    {
+     "name": "ЧЕБУРЯТА с мясом",
+     "desc": "",
+     "price": 850,
+     "img": null
+    },
+    {
+     "name": "Чебурек в подарок",
+     "desc": "",
+     "price": 600,
+     "img": null
+    },
+    {
+     "name": "Чебурек с бананом",
+     "desc": "",
+     "price": 900,
+     "img": null
+    },
+    {
+     "name": "Чебурек с курицей",
+     "desc": "",
+     "price": 600,
+     "img": null
+    },
+    {
+     "name": "Чебурек с сыром",
+     "desc": "",
+     "price": 800,
+     "img": null
+    }
+   ]
+  },
+  {
+   "kitchen": "ШОУ ПРОГРАММА",
+   "name": "ШОУ ПРОГРАММА",
+   "items": [
+    {
+     "name": "Диана дизайн",
+     "desc": "",
+     "price": 1500,
+     "img": null
+    },
+    {
+     "name": "Диана дизайн",
+     "desc": "",
+     "price": 5000,
+     "img": null
+    },
+    {
+     "name": "Новогодняя шоу программа",
+     "desc": "",
+     "price": 3000,
+     "img": null
+    },
+    {
+     "name": "Украшение Э.Е",
+     "desc": "",
+     "price": 225000,
+     "img": null
+    }
+   ]
+  }
+ ]
+}
